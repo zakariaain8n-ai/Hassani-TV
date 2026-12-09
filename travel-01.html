@@ -64,6 +64,8 @@ a{color:inherit;text-decoration:none}
 .article-quick-answer h2{color:var(--article-brown);font-size:16px;margin:0 0 9px}
 .article-quick-answer p{color:#5f554d;font-size:13px;line-height:2.1;margin:0}
 .article-layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:35px;align-items:start;padding-bottom:70px}
+.article-main{grid-column:1;grid-row:1}
+.article-sidebar{grid-column:2;grid-row:1}
 .article-main{min-width:0;background:white;border:1px solid var(--article-border);border-radius:15px;padding:35px}
 .article-main h2{color:#30241e;font-size:22px;line-height:1.7;margin:42px 0 15px;font-weight:800;scroll-margin-top:100px}
 .article-main h2:first-child{margin-top:0}
@@ -125,7 +127,8 @@ a{color:inherit;text-decoration:none}
 .article-footer-links a{color:#c2b7ae;font-size:12px}
 .article-footer-links a:hover{color:white}
 .article-footer-bottom{display:flex;justify-content:space-between;gap:15px;padding-top:17px;border-top:1px solid rgba(255,255,255,.12);color:#b4a89e;font-size:11px}
-@media(max-width:850px){.article-layout{grid-template-columns:1fr}.article-sidebar{position:static;grid-row:1}.article-toc{grid-template-columns:repeat(2,minmax(0,1fr))}.article-nav{gap:15px}}
+@media(max-width:850px){.article-layout{grid-template-columns:1fr}.article-sidebar{position:static;grid-column:1;grid-row:1}
+.article-main{grid-column:1;grid-row:2}.article-toc{grid-template-columns:repeat(2,minmax(0,1fr))}.article-nav{gap:15px}}
 @media(max-width:600px){.article-container{width:min(100% - 28px,520px)}.article-navbar{min-height:66px}.article-brand{font-size:17px}.article-brand img{width:29px;height:29px}.article-nav{display:none}.article-header-button{padding:9px 13px;font-size:11px}.article-breadcrumb{padding-top:18px;font-size:10px}.article-hero{padding-top:25px}.article-hero h1{font-size:27px}.article-intro{font-size:13px}.article-cover{height:225px;border-radius:12px}.article-quick-answer{padding:17px}.article-main{padding:21px 17px}.article-main h2{font-size:19px;margin-top:34px}.article-main p{font-size:13px}.article-toc{grid-template-columns:1fr}.article-footer-grid{grid-template-columns:1fr 1fr;gap:25px 18px}.article-footer-grid>div:first-child{grid-column:1/-1}.article-footer-bottom{flex-direction:column;gap:7px}}
 </style>
 </head>
@@ -337,7 +340,7 @@ a{color:inherit;text-decoration:none}
 <tr><td>السحب</td><td>قبل مرور شهرين من الإصدار</td><td>تجنب إلغاء الجواز</td></tr>
 <tr><td>تقديم طلب التأشيرة (إن وجد)</td><td>بعد سحب الجواز</td><td>طلب بجواز صالح</td></tr>
 </tbody></table></div>
-<p>إلا كنت غادي تقدم على تأشيرة، ما تحجزش الرحلة بشكل نهائي حتى تتأكد من صلاحية الجواز وتواريخ الموعد. شوف كذلك <a href="travel-03.html">دليل فيزا شنغن من المغرب</a>.</p>
+<p>إلا كنت غادي تقدم على تأشيرة، ما تحجزش الرحلة بشكل نهائي حتى تتأكد من صلاحية الجواز وتواريخ الموعد. شوف كذلك <a href="travel-04.html">دليل فيزا شنغن من المغرب</a>.</p>
 
 <h2 id="special">10. حالات خاصة: القاصر والضياع والإقامة بالخارج</h2>
 <h3>جواز القاصر</h3>
@@ -395,7 +398,7 @@ a{color:inherit;text-decoration:none}
 <section class="article-related">
 <h2>مقالات أخرى من قسم السفر والتأشيرات</h2>
 <a href="travel-02.html" class="article-related-link"><span>ضاع ليك جواز السفر أو تسرق؟ شنو تدير؟</span><span>←</span></a>
-<a href="travel-03.html" class="article-related-link"><span>كيفاش تطلب فيزا شنغن من المغرب لأول مرة؟</span><span>←</span></a>
+<a href="travel-04.html" class="article-related-link"><span>كيفاش تطلب فيزا شنغن من المغرب لأول مرة؟</span><span>←</span></a>
 <a href="travel.html" class="article-related-link"><span>الرجوع إلى جميع أدلة السفر والتأشيرات</span><span>←</span></a>
 </section>
 
