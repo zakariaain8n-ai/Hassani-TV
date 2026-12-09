@@ -1,4 +1,4 @@
-# ملف: `travel.html`
+# `travel.html` — النسخة المعدلة
 
 ```html
 <!DOCTYPE html>
@@ -7,8 +7,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>السفر والتأشيرات في المغرب | دليل الوثائق والإجراءات</title>
-  <meta name="description" content="دليل السفر والتأشيرات للمغاربة: جواز السفر، فيزا شنغن، مواعيد التأشيرة، الوثائق المطلوبة، رفض الفيزا وإجراءات السفر.">
+  <title>السفر والتأشيرات في المغرب | دليل المغرب</title>
+  <meta name="description" content="دليل السفر والتأشيرات للمغاربة: جواز السفر، فيزا شنغن، مواعيد التأشيرة، الوثائق المطلوبة وإجراءات السفر.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://hassani-tv.site/travel.html">
 
@@ -25,14 +25,13 @@
 
   <style>
     :root {
-      --travel-brown: #69250D;
-      --travel-brown-light: #8b6547;
-      --travel-bg: #faf9f7;
-      --travel-card: #ffffff;
-      --travel-text: #24211f;
-      --travel-muted: #817a74;
-      --travel-border: #eae5df;
-      --travel-soft: #f3eee8;
+      --brown: #69250D;
+      --brown-light: #8b6547;
+      --bg: #faf9f7;
+      --text: #28221e;
+      --muted: #817a74;
+      --border: #eae5df;
+      --soft: #f3eee8;
     }
 
     * {
@@ -45,8 +44,8 @@
 
     body {
       margin: 0;
-      background: var(--travel-bg);
-      color: var(--travel-text);
+      background: var(--bg);
+      color: var(--text);
       font-family: 'Cairo', sans-serif;
     }
 
@@ -60,14 +59,14 @@
       margin-inline: auto;
     }
 
-    /* Header */
+    /* HEADER */
 
     .travel-header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(250, 249, 247, .96);
-      border-bottom: 1px solid var(--travel-border);
+      background: rgba(250,249,247,.96);
+      border-bottom: 1px solid var(--border);
       backdrop-filter: blur(12px);
     }
 
@@ -85,7 +84,6 @@
       gap: 10px;
       font-size: 20px;
       font-weight: 800;
-      color: #241c18;
       white-space: nowrap;
     }
 
@@ -110,26 +108,23 @@
 
     .travel-nav a:hover,
     .travel-nav a.active {
-      color: var(--travel-brown);
+      color: var(--brown);
     }
 
     .travel-nav a.active {
-      border-bottom: 2px solid var(--travel-brown);
+      border-bottom: 2px solid var(--brown);
       padding-bottom: 7px;
     }
 
     .travel-header-button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
       padding: 11px 20px;
       border-radius: 30px;
-      background: var(--travel-brown);
+      background: var(--brown);
       color: white;
       font-size: 13px;
       font-weight: 700;
-      transition: background .2s, transform .2s;
       white-space: nowrap;
+      transition: .2s;
     }
 
     .travel-header-button:hover {
@@ -137,16 +132,12 @@
       transform: translateY(-2px);
     }
 
-    /* Breadcrumb */
+    /* BREADCRUMB */
 
     .travel-breadcrumb {
       padding-top: 25px;
-      color: var(--travel-muted);
+      color: var(--muted);
       font-size: 13px;
-    }
-
-    .travel-breadcrumb a:hover {
-      color: var(--travel-brown);
     }
 
     .travel-breadcrumb span {
@@ -154,7 +145,7 @@
       color: #b6aaa0;
     }
 
-    /* Hero */
+    /* HERO */
 
     .travel-hero {
       display: grid;
@@ -165,29 +156,15 @@
       padding-bottom: 65px;
     }
 
-    .travel-hero-content {
-      padding-block: 15px;
-    }
-
     .travel-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
+      display: inline-block;
       padding: 7px 13px;
       border-radius: 30px;
       background: #f0e8df;
-      color: var(--travel-brown);
+      color: var(--brown);
       font-size: 12px;
       font-weight: 700;
       margin-bottom: 19px;
-    }
-
-    .travel-eyebrow::before {
-      content: "";
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--travel-brown);
     }
 
     .travel-hero h1 {
@@ -199,7 +176,7 @@
     }
 
     .travel-hero h1 span {
-      color: var(--travel-brown);
+      color: var(--brown);
     }
 
     .travel-hero-description {
@@ -208,13 +185,6 @@
       font-size: 15px;
       line-height: 2.1;
       margin: 0 0 25px;
-    }
-
-    .travel-hero-actions {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
     }
 
     .travel-primary-button,
@@ -231,7 +201,7 @@
     }
 
     .travel-primary-button {
-      background: var(--travel-brown);
+      background: var(--brown);
       color: white;
     }
 
@@ -242,19 +212,20 @@
 
     .travel-secondary-button {
       border: 1px solid #dcd1c7;
-      color: var(--travel-brown);
+      color: var(--brown);
       background: white;
+      margin-right: 8px;
     }
 
     .travel-secondary-button:hover {
-      background: var(--travel-soft);
+      background: var(--soft);
     }
 
     .travel-hero-image {
-      position: relative;
       min-height: 365px;
       border-radius: 19px;
       overflow: hidden;
+      position: relative;
       background: #e9e1d8;
     }
 
@@ -276,10 +247,9 @@
       color: #33251e;
       font-size: 13px;
       font-weight: 700;
-      box-shadow: 0 5px 20px rgba(0,0,0,.08);
     }
 
-    /* Information strip */
+    /* INFO STRIP */
 
     .travel-info-strip {
       display: grid;
@@ -293,7 +263,7 @@
       align-items: flex-start;
       gap: 13px;
       padding: 20px;
-      border: 1px solid var(--travel-border);
+      border: 1px solid var(--border);
       border-radius: 13px;
       background: white;
     }
@@ -305,8 +275,8 @@
       display: grid;
       place-items: center;
       border-radius: 10px;
-      background: var(--travel-soft);
-      color: var(--travel-brown);
+      background: var(--soft);
+      color: var(--brown);
       font-size: 18px;
     }
 
@@ -317,13 +287,13 @@
     }
 
     .travel-info-item p {
-      color: var(--travel-muted);
+      color: var(--muted);
       font-size: 12px;
       line-height: 1.8;
       margin: 0;
     }
 
-    /* Section heading */
+    /* ARTICLES SECTION */
 
     .travel-section {
       padding-bottom: 75px;
@@ -334,11 +304,11 @@
       align-items: flex-end;
       justify-content: space-between;
       gap: 20px;
-      margin-bottom: 25px;
+      margin-bottom: 27px;
     }
 
     .travel-section-kicker {
-      color: var(--travel-brown-light);
+      color: var(--brown-light);
       font-size: 12px;
       font-weight: 800;
       margin-bottom: 7px;
@@ -352,14 +322,14 @@
     }
 
     .travel-section-heading p {
-      color: var(--travel-muted);
+      color: var(--muted);
       font-size: 13px;
       line-height: 1.9;
       margin: 5px 0 0;
     }
 
     .travel-count {
-      color: var(--travel-brown);
+      color: var(--brown);
       background: #f0e8df;
       border-radius: 30px;
       padding: 8px 14px;
@@ -368,37 +338,7 @@
       white-space: nowrap;
     }
 
-    /* Topic filters */
-
-    .travel-filters {
-      display: flex;
-      align-items: center;
-      gap: 9px;
-      flex-wrap: wrap;
-      margin-bottom: 25px;
-    }
-
-    .travel-filter {
-      border: 1px solid var(--travel-border);
-      background: white;
-      color: #6d655e;
-      padding: 9px 16px;
-      border-radius: 30px;
-      font-family: inherit;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: .2s;
-    }
-
-    .travel-filter:hover,
-    .travel-filter.active {
-      color: white;
-      border-color: var(--travel-brown);
-      background: var(--travel-brown);
-    }
-
-    /* Article cards */
+    /* CLICKABLE ARTICLE CARDS */
 
     .travel-grid {
       display: grid;
@@ -407,20 +347,28 @@
     }
 
     .travel-card {
-      min-height: 220px;
+      min-height: 225px;
       display: flex;
       flex-direction: column;
       padding: 22px;
-      border: 1px solid var(--travel-border);
+      border: 1px solid var(--border);
       border-radius: 14px;
-      background: var(--travel-card);
+      background: white;
+      color: var(--text);
       transition: transform .22s, box-shadow .22s, border-color .22s;
+      cursor: pointer;
+      outline: none;
     }
 
     .travel-card:hover {
       transform: translateY(-4px);
       border-color: #d9c7b7;
-      box-shadow: 0 12px 30px rgba(65, 39, 22, .06);
+      box-shadow: 0 12px 30px rgba(65,39,22,.07);
+    }
+
+    .travel-card:focus-visible {
+      outline: 3px solid #b88d6b;
+      outline-offset: 3px;
     }
 
     .travel-card-top {
@@ -435,14 +383,13 @@
       color: #a69a8f;
       font-size: 12px;
       font-weight: 800;
-      letter-spacing: .5px;
     }
 
     .travel-card-category {
       padding: 5px 10px;
       border-radius: 30px;
       background: #f5f0eb;
-      color: var(--travel-brown-light);
+      color: var(--brown-light);
       font-size: 10px;
       font-weight: 700;
     }
@@ -456,7 +403,7 @@
     }
 
     .travel-card p {
-      color: var(--travel-muted);
+      color: var(--muted);
       font-size: 12px;
       line-height: 2;
       margin: 0 0 20px;
@@ -473,32 +420,22 @@
     }
 
     .travel-card-status {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
       color: #8c8177;
       font-size: 11px;
       font-weight: 700;
     }
 
-    .travel-card-status::before {
-      content: "";
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: #c2a78f;
-    }
-
     .travel-card-arrow {
-      color: var(--travel-brown);
-      font-size: 17px;
+      color: var(--brown);
+      font-size: 19px;
+      transition: transform .2s;
     }
 
-    .travel-card[hidden] {
-      display: none;
+    .travel-card:hover .travel-card-arrow {
+      transform: translateX(-5px);
     }
 
-    /* Advice panel */
+    /* ADVICE */
 
     .travel-advice {
       display: grid;
@@ -527,17 +464,17 @@
     }
 
     .travel-advice-label {
-      color: var(--travel-brown);
+      color: var(--brown);
       font-size: 12px;
       font-weight: 800;
       white-space: nowrap;
     }
 
-    /* Footer */
+    /* FOOTER */
 
     .travel-footer {
       background: #241b16;
-      color: #fff;
+      color: white;
       padding: 48px 0 20px;
     }
 
@@ -593,7 +530,7 @@
       font-size: 11px;
     }
 
-    /* Responsive */
+    /* RESPONSIVE */
 
     @media (max-width: 900px) {
       .travel-hero {
@@ -648,10 +585,6 @@
         gap: 22px;
         padding-top: 25px;
         padding-bottom: 40px;
-      }
-
-      .travel-hero-content {
-        padding: 0;
       }
 
       .travel-hero h1 {
@@ -743,7 +676,7 @@
 
 <body>
 
-  <!-- Header -->
+  <!-- HEADER -->
   <header class="travel-header">
     <div class="travel-container travel-navbar">
 
@@ -769,7 +702,7 @@
 
   <main>
 
-    <!-- Breadcrumb -->
+    <!-- BREADCRUMB -->
     <div class="travel-container travel-breadcrumb">
       <a href="index.html">الرئيسية</a>
       <span>/</span>
@@ -777,7 +710,7 @@
     </div>
 
 
-    <!-- Hero -->
+    <!-- HERO -->
     <section class="travel-container travel-hero">
 
       <div class="travel-hero-content">
@@ -798,22 +731,20 @@
           شروحات عملية تساعدك على الاستعداد وتجنب الأخطاء الشائعة.
         </p>
 
-        <div class="travel-hero-actions">
-          <a href="#travel-guides" class="travel-primary-button">
-            تصفح أدلة السفر ←
-          </a>
+        <a href="#travel-guides" class="travel-primary-button">
+          تصفح أدلة السفر ←
+        </a>
 
-          <a href="#travel-advice" class="travel-secondary-button">
-            نصائح قبل السفر
-          </a>
-        </div>
+        <a href="#travel-advice" class="travel-secondary-button">
+          نصائح قبل السفر
+        </a>
 
       </div>
 
       <div class="travel-hero-image">
         <img
           src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=85"
-          alt="خريطة سفر وحقيبة وجوازات سفر"
+          alt="خريطة سفر وحقيبة"
           fetchpriority="high"
         >
 
@@ -825,7 +756,7 @@
     </section>
 
 
-    <!-- Information strip -->
+    <!-- INFORMATION STRIP -->
     <section class="travel-container travel-info-strip">
 
       <div class="travel-info-item">
@@ -855,48 +786,23 @@
     </section>
 
 
-    <!-- Guides -->
+    <!-- ARTICLES -->
     <section class="travel-container travel-section" id="travel-guides">
 
       <div class="travel-section-heading">
         <div>
           <div class="travel-section-kicker">مكتبة الأدلة</div>
           <h2>شنو المعلومة اللي كتقلب عليها؟</h2>
-          <p>اختار الموضوع المناسب ليك للوصول إلى الدليل المطلوب.</p>
+          <p>اختار الموضوع المناسب ليك واضغط على البطاقة كاملة لفتح الدليل.</p>
         </div>
 
         <div class="travel-count">15 موضوعاً</div>
       </div>
 
 
-      <!-- Filters -->
-      <div class="travel-filters" aria-label="تصفية المواضيع">
-        <button class="travel-filter active" type="button" data-filter="all">
-          جميع المواضيع
-        </button>
-
-        <button class="travel-filter" type="button" data-filter="passport">
-          جواز السفر
-        </button>
-
-        <button class="travel-filter" type="button" data-filter="visa">
-          التأشيرات
-        </button>
-
-        <button class="travel-filter" type="button" data-filter="preparation">
-          تحضير السفر
-        </button>
-
-        <button class="travel-filter" type="button" data-filter="special">
-          حالات خاصة
-        </button>
-      </div>
-
-
-      <!-- Article cards -->
       <div class="travel-grid">
 
-        <article class="travel-card" data-category="passport">
+        <a href="travel-01.html" class="travel-card">
           <div class="travel-card-top">
             <span class="travel-card-number">01</span>
             <span class="travel-card-category">جواز السفر</span>
@@ -907,10 +813,10 @@
             <span class="travel-card-status">الدليل قريباً</span>
             <span class="travel-card-arrow">←</span>
           </div>
-        </article>
+        </a>
 
 
-        <article class="travel-card" data-category="passport">
+        <a href="travel-02.html" class="travel-card">
           <div class="travel-card-top">
             <span class="travel-card-number">02</span>
             <span class="travel-card-category">جواز السفر</span>
@@ -921,10 +827,10 @@
             <span class="travel-card-status">الدليل قريباً</span>
             <span class="travel-card-arrow">←</span>
           </div>
-        </article>
+        </a>
 
 
-        <article class="travel-card" data-category="visa">
+        <a href="travel-03.html" class="travel-card">
           <div class="travel-card-top">
             <span class="travel-card-number">03</span>
             <span class="travel-card-category">تأشيرة شنغن</span>
@@ -935,10 +841,10 @@
             <span class="travel-card-status">الدليل قريباً</span>
             <span class="travel-card-arrow">←</span>
           </div>
-        </article>
+        </a>
 
 
-        <article class="travel-card" data-category="visa">
+        <a href="travel-04.html" class="travel-card">
           <div class="travel-card-top">
             <span class="travel-card-number">04</span>
             <span class="travel-card-category">الوثائق</span>
@@ -949,10 +855,10 @@
             <span class="travel-card-status">الدليل قريباً</span>
             <span class="travel-card-arrow">←</span>
           </div>
-        </article>
+        </a>
 
 
-        <article class="travel-card" data-category="visa">
+        <a href="travel-05.html" class="travel-card">
           <div class="travel-card-top">
             <span class="travel-card-number">05</span>
             <span class="travel-card-category">مواعيد التأشيرة</span>
@@ -963,10 +869,10 @@
             <span class="travel-card-status">الدليل قريباً</span>
             <span class="travel-card-arrow">←</span>
           </div>
-        </article>
+        </a>
 
 
-        <article class="travel-card" data-category="visa">
+        <a href="travel-06.html" class="travel-card">
           <div class="travel-card-top">
             <span class="travel-card-number">06</span>
             <span class="travel-card-category">رفض التأشيرة</span>
@@ -977,10 +883,10 @@
             <span class="travel-card-status">الدليل قريباً</span>
             <span class="travel-card-arrow">←</span>
           </div>
-        </article>
+        </a>
 
 
-        <article class="travel-card" data-category="visa">
+        <a href="travel-07.html" class="travel-card">
           <div class="travel-card-top">
             <span class="travel-card-number">07</span>
             <span class="travel-card-category">تتبع الطلب</span>
@@ -991,10 +897,10 @@
             <span class="travel-card-status">الدليل قريباً</span>
             <span class="travel-card-arrow">←</span>
           </div>
-        </article>
+        </a>
 
 
-        <article class="travel-card" data-category="visa">
+        <a href="travel-08.html" class="travel-card">
           <div class="travel-card-top">
             <span class="travel-card-number">08</span>
             <span class="travel-card-category">قواعد شنغن</span>
@@ -1005,10 +911,10 @@
             <span class="travel-card-status">الدليل قريباً</span>
             <span class="travel-card-arrow">←</span>
           </div>
-        </article>
+        </a>
 
 
-        <article class="travel-card" data-category="visa">
+        <a href="travel-09.html" class="travel-card">
           <div class="travel-card-top">
             <span class="travel-card-number">09</span>
             <span class="travel-card-category">فيزا فرنسا</span>
@@ -1019,10 +925,10 @@
             <span class="travel-card-status">الدليل قريباً</span>
             <span class="travel-card-arrow">←</span>
           </div>
-        </article>
+        </a>
 
 
-        <article class="travel-card" data-category="visa">
+        <a href="travel-10.html" class="travel-card">
           <div class="travel-card-top">
             <span class="travel-card-number">10</span>
             <span class="travel-card-category">فيزا إسبانيا</span>
@@ -1033,10 +939,10 @@
             <span class="travel-card-status">الدليل قريباً</span>
             <span class="travel-card-arrow">←</span>
           </div>
-        </article>
+        </a>
 
 
-        <article class="travel-card" data-category="preparation">
+        <a href="travel-11.html" class="travel-card">
           <div class="travel-card-top">
             <span class="travel-card-number">11</span>
             <span class="travel-card-category">وثائق السفر</span>
@@ -1047,10 +953,10 @@
             <span class="travel-card-status">الدليل قريباً</span>
             <span class="travel-card-arrow">←</span>
           </div>
-        </article>
+        </a>
 
 
-        <article class="travel-card" data-category="special">
+        <a href="travel-12.html" class="travel-card">
           <div class="travel-card-top">
             <span class="travel-card-number">12</span>
             <span class="travel-card-category">حالات خاصة</span>
@@ -1061,10 +967,10 @@
             <span class="travel-card-status">الدليل قريباً</span>
             <span class="travel-card-arrow">←</span>
           </div>
-        </article>
+        </a>
 
 
-        <article class="travel-card" data-category="preparation">
+        <a href="travel-13.html" class="travel-card">
           <div class="travel-card-top">
             <span class="travel-card-number">13</span>
             <span class="travel-card-category">التأمين</span>
@@ -1075,10 +981,10 @@
             <span class="travel-card-status">الدليل قريباً</span>
             <span class="travel-card-arrow">←</span>
           </div>
-        </article>
+        </a>
 
 
-        <article class="travel-card" data-category="preparation">
+        <a href="travel-14.html" class="travel-card">
           <div class="travel-card-top">
             <span class="travel-card-number">14</span>
             <span class="travel-card-category">وجهات السفر</span>
@@ -1089,10 +995,10 @@
             <span class="travel-card-status">الدليل قريباً</span>
             <span class="travel-card-arrow">←</span>
           </div>
-        </article>
+        </a>
 
 
-        <article class="travel-card" data-category="special">
+        <a href="travel-15.html" class="travel-card">
           <div class="travel-card-top">
             <span class="travel-card-number">15</span>
             <span class="travel-card-category">تأشيرة العبور</span>
@@ -1103,13 +1009,13 @@
             <span class="travel-card-status">الدليل قريباً</span>
             <span class="travel-card-arrow">←</span>
           </div>
-        </article>
+        </a>
 
       </div>
     </section>
 
 
-    <!-- Advice -->
+    <!-- ADVICE -->
     <section class="travel-container" id="travel-advice">
       <div class="travel-advice">
         <div>
@@ -1130,7 +1036,7 @@
   </main>
 
 
-  <!-- Footer -->
+  <!-- FOOTER -->
   <footer class="travel-footer">
     <div class="travel-container">
 
@@ -1174,45 +1080,7 @@
     </div>
   </footer>
 
-
-  <script>
-    const travelFilters = document.querySelectorAll('.travel-filter');
-    const travelCards = document.querySelectorAll('.travel-card');
-
-    travelFilters.forEach((button) => {
-      button.addEventListener('click', () => {
-        const selected = button.dataset.filter;
-
-        travelFilters.forEach((item) => {
-          item.classList.remove('active');
-        });
-
-        button.classList.add('active');
-
-        travelCards.forEach((card) => {
-          const category = card.dataset.category;
-          card.hidden = selected !== 'all' && category !== selected;
-        });
-      });
-    });
-  </script>
-
 </body>
 </html>
 ```
 
-## ربط الصفحة بالرئيسية
-
-فـ `index.html` قلب على بطاقة **السفر والتأشيرات** وبدّل الرابط القديم:
-
-```html
-href="index.html#articles"
-```
-
-بالرابط الجديد:
-
-```html
-href="travel.html"
-```
-
-دير نفس التغيير فالرابط ديال البطاقة كاملة، باش الضغط على البطاقة يفتح صفحة القسم.
