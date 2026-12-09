@@ -1,0 +1,1218 @@
+# ملف: `travel.html`
+
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>السفر والتأشيرات في المغرب | دليل الوثائق والإجراءات</title>
+  <meta name="description" content="دليل السفر والتأشيرات للمغاربة: جواز السفر، فيزا شنغن، مواعيد التأشيرة، الوثائق المطلوبة، رفض الفيزا وإجراءات السفر.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://hassani-tv.site/travel.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="السفر والتأشيرات في المغرب | دليل المغرب">
+  <meta property="og:description" content="معلومات عملية حول جواز السفر والتأشيرات وإجراءات السفر من المغرب.">
+  <meta property="og:url" content="https://hassani-tv.site/travel.html">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    :root {
+      --travel-brown: #69250D;
+      --travel-brown-light: #8b6547;
+      --travel-bg: #faf9f7;
+      --travel-card: #ffffff;
+      --travel-text: #24211f;
+      --travel-muted: #817a74;
+      --travel-border: #eae5df;
+      --travel-soft: #f3eee8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--travel-bg);
+      color: var(--travel-text);
+      font-family: 'Cairo', sans-serif;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .travel-container {
+      width: min(1120px, calc(100% - 40px));
+      margin-inline: auto;
+    }
+
+    /* Header */
+
+    .travel-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 249, 247, .96);
+      border-bottom: 1px solid var(--travel-border);
+      backdrop-filter: blur(12px);
+    }
+
+    .travel-navbar {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .travel-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 20px;
+      font-weight: 800;
+      color: #241c18;
+      white-space: nowrap;
+    }
+
+    .travel-brand img {
+      width: 34px;
+      height: 34px;
+      object-fit: contain;
+    }
+
+    .travel-nav {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .travel-nav a {
+      color: #625c57;
+      font-size: 14px;
+      font-weight: 600;
+      transition: color .2s;
+    }
+
+    .travel-nav a:hover,
+    .travel-nav a.active {
+      color: var(--travel-brown);
+    }
+
+    .travel-nav a.active {
+      border-bottom: 2px solid var(--travel-brown);
+      padding-bottom: 7px;
+    }
+
+    .travel-header-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 20px;
+      border-radius: 30px;
+      background: var(--travel-brown);
+      color: white;
+      font-size: 13px;
+      font-weight: 700;
+      transition: background .2s, transform .2s;
+      white-space: nowrap;
+    }
+
+    .travel-header-button:hover {
+      background: #4f1b0a;
+      transform: translateY(-2px);
+    }
+
+    /* Breadcrumb */
+
+    .travel-breadcrumb {
+      padding-top: 25px;
+      color: var(--travel-muted);
+      font-size: 13px;
+    }
+
+    .travel-breadcrumb a:hover {
+      color: var(--travel-brown);
+    }
+
+    .travel-breadcrumb span {
+      margin-inline: 7px;
+      color: #b6aaa0;
+    }
+
+    /* Hero */
+
+    .travel-hero {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      gap: 48px;
+      align-items: center;
+      padding-top: 35px;
+      padding-bottom: 65px;
+    }
+
+    .travel-hero-content {
+      padding-block: 15px;
+    }
+
+    .travel-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 13px;
+      border-radius: 30px;
+      background: #f0e8df;
+      color: var(--travel-brown);
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 19px;
+    }
+
+    .travel-eyebrow::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--travel-brown);
+    }
+
+    .travel-hero h1 {
+      font-size: clamp(30px, 4vw, 43px);
+      line-height: 1.55;
+      font-weight: 800;
+      margin: 0 0 17px;
+      color: #251c17;
+    }
+
+    .travel-hero h1 span {
+      color: var(--travel-brown);
+    }
+
+    .travel-hero-description {
+      max-width: 520px;
+      color: #746d67;
+      font-size: 15px;
+      line-height: 2.1;
+      margin: 0 0 25px;
+    }
+
+    .travel-hero-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .travel-primary-button,
+    .travel-secondary-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 10px 20px;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 700;
+      transition: .2s;
+    }
+
+    .travel-primary-button {
+      background: var(--travel-brown);
+      color: white;
+    }
+
+    .travel-primary-button:hover {
+      background: #4f1b0a;
+      transform: translateY(-2px);
+    }
+
+    .travel-secondary-button {
+      border: 1px solid #dcd1c7;
+      color: var(--travel-brown);
+      background: white;
+    }
+
+    .travel-secondary-button:hover {
+      background: var(--travel-soft);
+    }
+
+    .travel-hero-image {
+      position: relative;
+      min-height: 365px;
+      border-radius: 19px;
+      overflow: hidden;
+      background: #e9e1d8;
+    }
+
+    .travel-hero-image img {
+      width: 100%;
+      height: 365px;
+      display: block;
+      object-fit: cover;
+    }
+
+    .travel-image-caption {
+      position: absolute;
+      bottom: 17px;
+      right: 17px;
+      left: 17px;
+      padding: 14px 17px;
+      border-radius: 11px;
+      background: rgba(255,255,255,.94);
+      color: #33251e;
+      font-size: 13px;
+      font-weight: 700;
+      box-shadow: 0 5px 20px rgba(0,0,0,.08);
+    }
+
+    /* Information strip */
+
+    .travel-info-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      margin-bottom: 75px;
+    }
+
+    .travel-info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 13px;
+      padding: 20px;
+      border: 1px solid var(--travel-border);
+      border-radius: 13px;
+      background: white;
+    }
+
+    .travel-info-icon {
+      width: 39px;
+      height: 39px;
+      flex: 0 0 39px;
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      background: var(--travel-soft);
+      color: var(--travel-brown);
+      font-size: 18px;
+    }
+
+    .travel-info-item strong {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+
+    .travel-info-item p {
+      color: var(--travel-muted);
+      font-size: 12px;
+      line-height: 1.8;
+      margin: 0;
+    }
+
+    /* Section heading */
+
+    .travel-section {
+      padding-bottom: 75px;
+    }
+
+    .travel-section-heading {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 25px;
+    }
+
+    .travel-section-kicker {
+      color: var(--travel-brown-light);
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 7px;
+    }
+
+    .travel-section-heading h2 {
+      margin: 0;
+      font-size: 25px;
+      line-height: 1.6;
+      font-weight: 800;
+    }
+
+    .travel-section-heading p {
+      color: var(--travel-muted);
+      font-size: 13px;
+      line-height: 1.9;
+      margin: 5px 0 0;
+    }
+
+    .travel-count {
+      color: var(--travel-brown);
+      background: #f0e8df;
+      border-radius: 30px;
+      padding: 8px 14px;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* Topic filters */
+
+    .travel-filters {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      flex-wrap: wrap;
+      margin-bottom: 25px;
+    }
+
+    .travel-filter {
+      border: 1px solid var(--travel-border);
+      background: white;
+      color: #6d655e;
+      padding: 9px 16px;
+      border-radius: 30px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .travel-filter:hover,
+    .travel-filter.active {
+      color: white;
+      border-color: var(--travel-brown);
+      background: var(--travel-brown);
+    }
+
+    /* Article cards */
+
+    .travel-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 19px;
+    }
+
+    .travel-card {
+      min-height: 220px;
+      display: flex;
+      flex-direction: column;
+      padding: 22px;
+      border: 1px solid var(--travel-border);
+      border-radius: 14px;
+      background: var(--travel-card);
+      transition: transform .22s, box-shadow .22s, border-color .22s;
+    }
+
+    .travel-card:hover {
+      transform: translateY(-4px);
+      border-color: #d9c7b7;
+      box-shadow: 0 12px 30px rgba(65, 39, 22, .06);
+    }
+
+    .travel-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .travel-card-number {
+      color: #a69a8f;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .5px;
+    }
+
+    .travel-card-category {
+      padding: 5px 10px;
+      border-radius: 30px;
+      background: #f5f0eb;
+      color: var(--travel-brown-light);
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    .travel-card h3 {
+      font-size: 16px;
+      line-height: 1.9;
+      margin: 0 0 10px;
+      font-weight: 800;
+      color: #2c241f;
+    }
+
+    .travel-card p {
+      color: var(--travel-muted);
+      font-size: 12px;
+      line-height: 2;
+      margin: 0 0 20px;
+    }
+
+    .travel-card-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: auto;
+      padding-top: 13px;
+      border-top: 1px solid #f0ece8;
+    }
+
+    .travel-card-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #8c8177;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .travel-card-status::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #c2a78f;
+    }
+
+    .travel-card-arrow {
+      color: var(--travel-brown);
+      font-size: 17px;
+    }
+
+    .travel-card[hidden] {
+      display: none;
+    }
+
+    /* Advice panel */
+
+    .travel-advice {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 25px;
+      padding: 28px 30px;
+      margin-bottom: 75px;
+      border: 1px solid #e8ded4;
+      border-radius: 15px;
+      background: #f4eee8;
+    }
+
+    .travel-advice h2 {
+      font-size: 19px;
+      margin: 0 0 7px;
+      color: #3a281e;
+    }
+
+    .travel-advice p {
+      max-width: 760px;
+      color: #766b62;
+      font-size: 12px;
+      line-height: 2;
+      margin: 0;
+    }
+
+    .travel-advice-label {
+      color: var(--travel-brown);
+      font-size: 12px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    /* Footer */
+
+    .travel-footer {
+      background: #241b16;
+      color: #fff;
+      padding: 48px 0 20px;
+    }
+
+    .travel-footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 35px;
+    }
+
+    .travel-footer-brand {
+      font-size: 21px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .travel-footer-description {
+      max-width: 360px;
+      color: #c2b7ae;
+      font-size: 12px;
+      line-height: 2.1;
+      margin: 0;
+    }
+
+    .travel-footer-title {
+      font-size: 14px;
+      font-weight: 800;
+      margin-bottom: 15px;
+    }
+
+    .travel-footer-links {
+      display: grid;
+      gap: 10px;
+    }
+
+    .travel-footer-links a {
+      color: #c2b7ae;
+      font-size: 12px;
+      transition: color .2s;
+    }
+
+    .travel-footer-links a:hover {
+      color: white;
+    }
+
+    .travel-footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255,255,255,.12);
+      color: #b4a89e;
+      font-size: 11px;
+    }
+
+    /* Responsive */
+
+    @media (max-width: 900px) {
+      .travel-hero {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+      }
+
+      .travel-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .travel-nav {
+        gap: 17px;
+      }
+    }
+
+    @media (max-width: 650px) {
+      .travel-container {
+        width: min(100% - 28px, 520px);
+      }
+
+      .travel-navbar {
+        min-height: 66px;
+        gap: 10px;
+      }
+
+      .travel-brand {
+        font-size: 17px;
+      }
+
+      .travel-brand img {
+        width: 29px;
+        height: 29px;
+      }
+
+      .travel-nav {
+        display: none;
+      }
+
+      .travel-header-button {
+        padding: 9px 13px;
+        font-size: 11px;
+      }
+
+      .travel-breadcrumb {
+        padding-top: 18px;
+        font-size: 11px;
+      }
+
+      .travel-hero {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding-top: 25px;
+        padding-bottom: 40px;
+      }
+
+      .travel-hero-content {
+        padding: 0;
+      }
+
+      .travel-hero h1 {
+        font-size: 29px;
+      }
+
+      .travel-hero-description {
+        font-size: 13px;
+      }
+
+      .travel-hero-image,
+      .travel-hero-image img {
+        min-height: 230px;
+        height: 230px;
+      }
+
+      .travel-info-strip {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-bottom: 50px;
+      }
+
+      .travel-info-item {
+        padding: 15px;
+      }
+
+      .travel-section {
+        padding-bottom: 50px;
+      }
+
+      .travel-section-heading {
+        align-items: flex-start;
+      }
+
+      .travel-section-heading h2 {
+        font-size: 21px;
+      }
+
+      .travel-count {
+        font-size: 10px;
+        padding: 7px 10px;
+      }
+
+      .travel-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+      }
+
+      .travel-card {
+        min-height: 190px;
+        padding: 18px;
+      }
+
+      .travel-advice {
+        grid-template-columns: 1fr;
+        padding: 22px;
+        gap: 12px;
+        margin-bottom: 50px;
+      }
+
+      .travel-footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px 18px;
+      }
+
+      .travel-footer-grid > div:first-child {
+        grid-column: 1 / -1;
+      }
+
+      .travel-footer-bottom {
+        flex-direction: column;
+        gap: 7px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="travel-header">
+    <div class="travel-container travel-navbar">
+
+      <a href="index.html" class="travel-brand">
+        <img src="images/logo.png" alt="شعار دليل المغرب">
+        <span>دليل المغرب</span>
+      </a>
+
+      <nav class="travel-nav" aria-label="القائمة الرئيسية">
+        <a href="index.html">الرئيسية</a>
+        <a href="index.html#articles">الأقسام</a>
+        <a href="index.html#articles">المقالات</a>
+        <a href="about.html">من نحن</a>
+      </nav>
+
+      <a href="documents.html" class="travel-header-button">
+        استكشف الوثائق ←
+      </a>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- Breadcrumb -->
+    <div class="travel-container travel-breadcrumb">
+      <a href="index.html">الرئيسية</a>
+      <span>/</span>
+      <span>السفر والتأشيرات</span>
+    </div>
+
+
+    <!-- Hero -->
+    <section class="travel-container travel-hero">
+
+      <div class="travel-hero-content">
+
+        <div class="travel-eyebrow">
+          دليل السفر للمغاربة
+        </div>
+
+        <h1>
+          خطط لسفرك بثقة،
+          <span>وافهم الإجراءات</span>
+          قبل الانطلاق.
+        </h1>
+
+        <p class="travel-hero-description">
+          دليلك لفهم إجراءات السفر من المغرب، من استخراج جواز السفر
+          وتحضير ملف التأشيرة إلى معرفة الوثائق المطلوبة وتتبع الطلب.
+          شروحات عملية تساعدك على الاستعداد وتجنب الأخطاء الشائعة.
+        </p>
+
+        <div class="travel-hero-actions">
+          <a href="#travel-guides" class="travel-primary-button">
+            تصفح أدلة السفر ←
+          </a>
+
+          <a href="#travel-advice" class="travel-secondary-button">
+            نصائح قبل السفر
+          </a>
+        </div>
+
+      </div>
+
+      <div class="travel-hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=85"
+          alt="خريطة سفر وحقيبة وجوازات سفر"
+          fetchpriority="high"
+        >
+
+        <div class="travel-image-caption">
+          كلما فهمت الإجراءات مسبقاً، كان التحضير لرحلتك أوضح.
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- Information strip -->
+    <section class="travel-container travel-info-strip">
+
+      <div class="travel-info-item">
+        <div class="travel-info-icon">✈</div>
+        <div>
+          <strong>إجراءات السفر</strong>
+          <p>تعرف على الوثائق والخطوات الأساسية قبل السفر.</p>
+        </div>
+      </div>
+
+      <div class="travel-info-item">
+        <div class="travel-info-icon">▤</div>
+        <div>
+          <strong>ملفات التأشيرة</strong>
+          <p>افهم الوثائق المطلوبة وكيفية تحضير ملفك.</p>
+        </div>
+      </div>
+
+      <div class="travel-info-item">
+        <div class="travel-info-icon">✓</div>
+        <div>
+          <strong>معلومات موثوقة</strong>
+          <p>التوجيه إلى الجهات الرسمية للتحقق من المستجدات.</p>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- Guides -->
+    <section class="travel-container travel-section" id="travel-guides">
+
+      <div class="travel-section-heading">
+        <div>
+          <div class="travel-section-kicker">مكتبة الأدلة</div>
+          <h2>شنو المعلومة اللي كتقلب عليها؟</h2>
+          <p>اختار الموضوع المناسب ليك للوصول إلى الدليل المطلوب.</p>
+        </div>
+
+        <div class="travel-count">15 موضوعاً</div>
+      </div>
+
+
+      <!-- Filters -->
+      <div class="travel-filters" aria-label="تصفية المواضيع">
+        <button class="travel-filter active" type="button" data-filter="all">
+          جميع المواضيع
+        </button>
+
+        <button class="travel-filter" type="button" data-filter="passport">
+          جواز السفر
+        </button>
+
+        <button class="travel-filter" type="button" data-filter="visa">
+          التأشيرات
+        </button>
+
+        <button class="travel-filter" type="button" data-filter="preparation">
+          تحضير السفر
+        </button>
+
+        <button class="travel-filter" type="button" data-filter="special">
+          حالات خاصة
+        </button>
+      </div>
+
+
+      <!-- Article cards -->
+      <div class="travel-grid">
+
+        <article class="travel-card" data-category="passport">
+          <div class="travel-card-top">
+            <span class="travel-card-number">01</span>
+            <span class="travel-card-category">جواز السفر</span>
+          </div>
+          <h3>كيفاش تجدد جواز السفر المغربي؟ الوثائق والخطوات ومتابعة الطلب</h3>
+          <p>تعرف على الوثائق الأساسية ومراحل تجديد جواز السفر وكيفاش تتابع الطلب ديالك.</p>
+          <div class="travel-card-bottom">
+            <span class="travel-card-status">الدليل قريباً</span>
+            <span class="travel-card-arrow">←</span>
+          </div>
+        </article>
+
+
+        <article class="travel-card" data-category="passport">
+          <div class="travel-card-top">
+            <span class="travel-card-number">02</span>
+            <span class="travel-card-category">جواز السفر</span>
+          </div>
+          <h3>ضاع ليك جواز السفر أو تسرق؟ شنو تدير داخل المغرب أو خارجو؟</h3>
+          <p>الخطوات اللي خاصك تعرفها للتعامل مع ضياع أو سرقة جواز السفر حسب مكان وجودك.</p>
+          <div class="travel-card-bottom">
+            <span class="travel-card-status">الدليل قريباً</span>
+            <span class="travel-card-arrow">←</span>
+          </div>
+        </article>
+
+
+        <article class="travel-card" data-category="visa">
+          <div class="travel-card-top">
+            <span class="travel-card-number">03</span>
+            <span class="travel-card-category">تأشيرة شنغن</span>
+          </div>
+          <h3>كيفاش تطلب فيزا شنغن من المغرب لأول مرة؟</h3>
+          <p>دليل المراحل الأساسية من تحديد نوع التأشيرة حتى تقديم الطلب والملف.</p>
+          <div class="travel-card-bottom">
+            <span class="travel-card-status">الدليل قريباً</span>
+            <span class="travel-card-arrow">←</span>
+          </div>
+        </article>
+
+
+        <article class="travel-card" data-category="visa">
+          <div class="travel-card-top">
+            <span class="travel-card-number">04</span>
+            <span class="travel-card-category">الوثائق</span>
+          </div>
+          <h3>ملف فيزا شنغن: شنو الوثائق اللي خاصك حسب الوضعية ديالك؟</h3>
+          <p>نظرة منظمة على الوثائق التي قد تختلف حسب العمل أو الدراسة أو الوضعية الشخصية.</p>
+          <div class="travel-card-bottom">
+            <span class="travel-card-status">الدليل قريباً</span>
+            <span class="travel-card-arrow">←</span>
+          </div>
+        </article>
+
+
+        <article class="travel-card" data-category="visa">
+          <div class="travel-card-top">
+            <span class="travel-card-number">05</span>
+            <span class="travel-card-category">مواعيد التأشيرة</span>
+          </div>
+          <h3>كيفاش تحجز موعد الفيزا؟ والفرق بين TLScontact وBLS وVFS</h3>
+          <p>فهم دور مراكز استقبال طلبات التأشيرة وكيفاش تعرف المركز المختص بطلبك.</p>
+          <div class="travel-card-bottom">
+            <span class="travel-card-status">الدليل قريباً</span>
+            <span class="travel-card-arrow">←</span>
+          </div>
+        </article>
+
+
+        <article class="travel-card" data-category="visa">
+          <div class="travel-card-top">
+            <span class="travel-card-number">06</span>
+            <span class="travel-card-category">رفض التأشيرة</span>
+          </div>
+          <h3>ترفضات ليك فيزا شنغن؟ فهم أسباب الرفض وشنو تقدر تدير من بعد</h3>
+          <p>كيفاش تقرا رسالة الرفض وتفهم الأسباب والخيارات المتاحة حسب حالتك.</p>
+          <div class="travel-card-bottom">
+            <span class="travel-card-status">الدليل قريباً</span>
+            <span class="travel-card-arrow">←</span>
+          </div>
+        </article>
+
+
+        <article class="travel-card" data-category="visa">
+          <div class="travel-card-top">
+            <span class="travel-card-number">07</span>
+            <span class="travel-card-category">تتبع الطلب</span>
+          </div>
+          <h3>كيفاش تتبع طلب الفيزا وتعرف واش الباسبور واجد؟</h3>
+          <p>تعرف على طرق تتبع الملف وفهم الحالات المختلفة التي يمكن أن تظهر في المنصة.</p>
+          <div class="travel-card-bottom">
+            <span class="travel-card-status">الدليل قريباً</span>
+            <span class="travel-card-arrow">←</span>
+          </div>
+        </article>
+
+
+        <article class="travel-card" data-category="visa">
+          <div class="travel-card-top">
+            <span class="travel-card-number">08</span>
+            <span class="travel-card-category">قواعد شنغن</span>
+          </div>
+          <h3>شنو الدولة اللي خاصك تطلب منها فيزا شنغن إلا كنت غادي تزور عدة دول؟</h3>
+          <p>فهم القاعدة المعتمدة لاختيار الدولة المختصة باستقبال طلب التأشيرة.</p>
+          <div class="travel-card-bottom">
+            <span class="travel-card-status">الدليل قريباً</span>
+            <span class="travel-card-arrow">←</span>
+          </div>
+        </article>
+
+
+        <article class="travel-card" data-category="visa">
+          <div class="travel-card-top">
+            <span class="travel-card-number">09</span>
+            <span class="travel-card-category">فيزا فرنسا</span>
+          </div>
+          <h3>فيزا فرنسا من المغرب: طريقة تقديم الطلب والوثائق ومراحل الملف</h3>
+          <p>شرح خطوات طلب التأشيرة الفرنسية والمصادر الرسمية التي يجب الرجوع إليها.</p>
+          <div class="travel-card-bottom">
+            <span class="travel-card-status">الدليل قريباً</span>
+            <span class="travel-card-arrow">←</span>
+          </div>
+        </article>
+
+
+        <article class="travel-card" data-category="visa">
+          <div class="travel-card-top">
+            <span class="travel-card-number">10</span>
+            <span class="travel-card-category">فيزا إسبانيا</span>
+          </div>
+          <h3>فيزا إسبانيا من المغرب: كيفاش تقدم الطلب وتحضر الملف؟</h3>
+          <p>تعرف على مراحل الطلب والوثائق والمعلومات الرسمية الخاصة بالتأشيرة الإسبانية.</p>
+          <div class="travel-card-bottom">
+            <span class="travel-card-status">الدليل قريباً</span>
+            <span class="travel-card-arrow">←</span>
+          </div>
+        </article>
+
+
+        <article class="travel-card" data-category="preparation">
+          <div class="travel-card-top">
+            <span class="travel-card-number">11</span>
+            <span class="travel-card-category">وثائق السفر</span>
+          </div>
+          <h3>رسالة الاستضافة والتكفل بالسكن: إمتى كتحتاجها وكيفاش تحضرها؟</h3>
+          <p>فهم الفرق بين إثبات الإقامة والاستضافة والوثائق التي قد تطلبها القنصلية.</p>
+          <div class="travel-card-bottom">
+            <span class="travel-card-status">الدليل قريباً</span>
+            <span class="travel-card-arrow">←</span>
+          </div>
+        </article>
+
+
+        <article class="travel-card" data-category="special">
+          <div class="travel-card-top">
+            <span class="travel-card-number">12</span>
+            <span class="travel-card-category">حالات خاصة</span>
+          </div>
+          <h3>السفر مع الأطفال القاصرين من المغرب: الوثائق وموافقة الولي</h3>
+          <p>معلومات حول وثائق سفر القاصرين والحالات التي تستدعي موافقة أو وثائق إضافية.</p>
+          <div class="travel-card-bottom">
+            <span class="travel-card-status">الدليل قريباً</span>
+            <span class="travel-card-arrow">←</span>
+          </div>
+        </article>
+
+
+        <article class="travel-card" data-category="preparation">
+          <div class="travel-card-top">
+            <span class="travel-card-number">13</span>
+            <span class="travel-card-category">التأمين</span>
+          </div>
+          <h3>التأمين على السفر لفيزا شنغن: شنو خاصك تعرف قبل ما تشريه؟</h3>
+          <p>شرح دور التأمين الطبي للسفر والنقاط التي ينبغي التحقق منها قبل اختياره.</p>
+          <div class="travel-card-bottom">
+            <span class="travel-card-status">الدليل قريباً</span>
+            <span class="travel-card-arrow">←</span>
+          </div>
+        </article>
+
+
+        <article class="travel-card" data-category="preparation">
+          <div class="travel-card-top">
+            <span class="travel-card-number">14</span>
+            <span class="travel-card-category">وجهات السفر</span>
+          </div>
+          <h3>شنو الدول اللي يقدر المغربي يسافر ليها بلا فيزا أو بإجراءات مبسطة؟</h3>
+          <p>كيفاش تتحقق من شروط الدخول والمدة المسموح بها قبل حجز الرحلة.</p>
+          <div class="travel-card-bottom">
+            <span class="travel-card-status">الدليل قريباً</span>
+            <span class="travel-card-arrow">←</span>
+          </div>
+        </article>
+
+
+        <article class="travel-card" data-category="special">
+          <div class="travel-card-top">
+            <span class="travel-card-number">15</span>
+            <span class="travel-card-category">تأشيرة العبور</span>
+          </div>
+          <h3>تأشيرة العبور (Visa de transit): إمتى كتحتاجها فالمطار وأثناء التوقف؟</h3>
+          <p>فهم حالات العبور بالمطارات والفرق بين التوقف داخل المطار ودخول البلد.</p>
+          <div class="travel-card-bottom">
+            <span class="travel-card-status">الدليل قريباً</span>
+            <span class="travel-card-arrow">←</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- Advice -->
+    <section class="travel-container" id="travel-advice">
+      <div class="travel-advice">
+        <div>
+          <h2>قبل ما تقدم على التأشيرة، تحقق من المعلومات الرسمية.</h2>
+          <p>
+            شروط التأشيرات والوثائق والرسوم ومواعيد معالجة الطلبات يمكن أن تتغير.
+            استعمل الأدلة لفهم المسطرة، ثم تحقق دائماً من الموقع الرسمي للقنصلية
+            أو الجهة المختصة قبل إيداع الملف.
+          </p>
+        </div>
+
+        <div class="travel-advice-label">
+          المعلومة الرسمية أولاً
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="travel-footer">
+    <div class="travel-container">
+
+      <div class="travel-footer-grid">
+
+        <div>
+          <div class="travel-footer-brand">دليل المغرب</div>
+          <p class="travel-footer-description">
+            دليل معلوماتي يساعدك على فهم الوثائق والمساطر والإجراءات
+            في المغرب بطريقة واضحة وعملية.
+          </p>
+        </div>
+
+        <div>
+          <div class="travel-footer-title">الأقسام</div>
+          <div class="travel-footer-links">
+            <a href="index.html#articles">جميع الأقسام</a>
+            <a href="documents.html">الوثائق الإدارية</a>
+            <a href="business.html">إنشاء المقاولات</a>
+            <a href="travel.html">السفر والتأشيرات</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="travel-footer-title">معلومات الموقع</div>
+          <div class="travel-footer-links">
+            <a href="about.html">من نحن</a>
+            <a href="contact.html">اتصل بنا</a>
+            <a href="privacy.html">سياسة الخصوصية</a>
+            <a href="terms.html">شروط الاستخدام</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="travel-footer-bottom">
+        <span>© 2026 دليل المغرب. جميع الحقوق محفوظة.</span>
+        <span>معلومات واضحة لخدمة القارئ.</span>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <script>
+    const travelFilters = document.querySelectorAll('.travel-filter');
+    const travelCards = document.querySelectorAll('.travel-card');
+
+    travelFilters.forEach((button) => {
+      button.addEventListener('click', () => {
+        const selected = button.dataset.filter;
+
+        travelFilters.forEach((item) => {
+          item.classList.remove('active');
+        });
+
+        button.classList.add('active');
+
+        travelCards.forEach((card) => {
+          const category = card.dataset.category;
+          card.hidden = selected !== 'all' && category !== selected;
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
+```
+
+## ربط الصفحة بالرئيسية
+
+فـ `index.html` قلب على بطاقة **السفر والتأشيرات** وبدّل الرابط القديم:
+
+```html
+href="index.html#articles"
+```
+
+بالرابط الجديد:
+
+```html
+href="travel.html"
+```
+
+دير نفس التغيير فالرابط ديال البطاقة كاملة، باش الضغط على البطاقة يفتح صفحة القسم.
