@@ -1,0 +1,757 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>العمل والدراسة في المغرب | دليل المغرب</title>
+    <meta name="description" content="اكتشف أدلة العمل والدراسة في المغرب: البحث عن وظيفة، عقود العمل، حقوق الأجراء، CNSS، التكوين المهني OFPPT، المنح ومعادلة الشهادات.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#69250D">
+
+    <link rel="canonical" href="https://hassani-tv.site/work_study.html">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        :root {
+            --work-primary: #69250D;
+            --work-secondary: #A85D38;
+            --work-bg: #F8F6F3;
+            --work-card: #FFFFFF;
+            --work-text: #35251E;
+            --work-muted: #776C65;
+            --work-border: #EAE1DA;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--work-bg);
+            color: var(--work-text);
+        }
+
+        .work-page {
+            padding: 30px 0 65px;
+            min-height: 75vh;
+        }
+
+        .work-container {
+            width: min(1120px, calc(100% - 36px));
+            margin: auto;
+        }
+
+        /* Hero */
+        .work-hero {
+            position: relative;
+            overflow: hidden;
+            min-height: 310px;
+            display: flex;
+            align-items: center;
+            border-radius: 20px;
+            margin-bottom: 28px;
+            background:
+                linear-gradient(270deg, rgba(43, 25, 17, .94), rgba(65, 37, 24, .78), rgba(65, 37, 24, .30)),
+                url("https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1400&q=85") center 42% / cover;
+            box-shadow: 0 10px 30px rgba(52, 31, 20, .10);
+        }
+
+        .work-hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 690px;
+            padding: 42px;
+            color: white;
+        }
+
+        .work-hero-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 13px;
+            border: 1px solid rgba(255,255,255,.28);
+            background: rgba(255,255,255,.12);
+            border-radius: 30px;
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+
+        .work-hero h1 {
+            font-size: clamp(28px, 4vw, 40px);
+            line-height: 1.5;
+            margin: 0 0 12px;
+            color: #fff;
+        }
+
+        .work-hero p {
+            color: rgba(255,255,255,.88);
+            font-size: 16px;
+            line-height: 2;
+            margin: 0;
+        }
+
+        /* Intro */
+        .work-intro {
+            background: var(--work-card);
+            border: 1px solid var(--work-border);
+            border-radius: 16px;
+            padding: 24px 26px;
+            margin-bottom: 25px;
+        }
+
+        .work-intro h2 {
+            color: var(--work-primary);
+            font-size: 21px;
+            margin: 0 0 9px;
+        }
+
+        .work-intro p {
+            color: var(--work-muted);
+            line-height: 2;
+            font-size: 15px;
+            margin: 0;
+        }
+
+        /* Statistics */
+        .work-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-bottom: 38px;
+        }
+
+        .work-stat {
+            background: #fff;
+            border: 1px solid var(--work-border);
+            border-radius: 13px;
+            padding: 17px;
+            text-align: center;
+        }
+
+        .work-stat strong {
+            display: block;
+            color: var(--work-primary);
+            font-size: 25px;
+            margin-bottom: 4px;
+        }
+
+        .work-stat span {
+            color: var(--work-muted);
+            font-size: 13px;
+        }
+
+        /* Section headings */
+        .work-section {
+            margin-top: 40px;
+        }
+
+        .work-section-heading {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            margin-bottom: 18px;
+        }
+
+        .work-section-icon {
+            width: 43px;
+            height: 43px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            border-radius: 12px;
+            background: #F1E5DD;
+            color: var(--work-primary);
+            font-size: 21px;
+        }
+
+        .work-section-heading h2 {
+            color: var(--work-primary);
+            font-size: 21px;
+            margin: 0 0 3px;
+        }
+
+        .work-section-heading p {
+            color: var(--work-muted);
+            font-size: 13px;
+            margin: 0;
+        }
+
+        /* Article cards */
+        .work-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 17px;
+        }
+
+        .work-card {
+            display: flex;
+            flex-direction: column;
+            min-height: 205px;
+            padding: 21px;
+            background: var(--work-card);
+            border: 1px solid var(--work-border);
+            border-radius: 14px;
+            text-decoration: none;
+            color: inherit;
+            transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+        }
+
+        .work-card:hover {
+            transform: translateY(-4px);
+            border-color: #D5B6A3;
+            box-shadow: 0 9px 23px rgba(64, 39, 25, .08);
+        }
+
+        .work-card-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .work-number {
+            color: #A18D80;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .work-card-icon {
+            width: 37px;
+            height: 37px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            background: #F7F0EB;
+            font-size: 18px;
+        }
+
+        .work-card h3 {
+            color: #39271E;
+            font-size: 16px;
+            line-height: 1.8;
+            margin: 0 0 9px;
+        }
+
+        .work-card p {
+            color: var(--work-muted);
+            font-size: 13px;
+            line-height: 1.9;
+            margin: 0 0 18px;
+        }
+
+        .work-card-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-top: auto;
+            padding-top: 13px;
+            border-top: 1px solid #F0EAE5;
+            color: var(--work-primary);
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .work-card-link span:last-child {
+            font-size: 18px;
+            transition: transform .2s ease;
+        }
+
+        .work-card:hover .work-card-link span:last-child {
+            transform: translateX(-4px);
+        }
+
+        /* Notice */
+        .work-notice {
+            display: flex;
+            gap: 14px;
+            align-items: flex-start;
+            padding: 20px;
+            margin-top: 42px;
+            background: #F3EEE9;
+            border: 1px solid #E8DCD2;
+            border-radius: 14px;
+        }
+
+        .work-notice-icon {
+            font-size: 22px;
+        }
+
+        .work-notice h2 {
+            color: var(--work-primary);
+            font-size: 16px;
+            margin: 0 0 6px;
+        }
+
+        .work-notice p {
+            color: var(--work-muted);
+            font-size: 13px;
+            line-height: 1.9;
+            margin: 0;
+        }
+
+        .work-bottom {
+            text-align: center;
+            padding: 35px 15px 5px;
+        }
+
+        .work-bottom h2 {
+            color: var(--work-primary);
+            font-size: 21px;
+            margin: 0 0 9px;
+        }
+
+        .work-bottom p {
+            color: var(--work-muted);
+            font-size: 14px;
+            line-height: 2;
+            margin: 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 850px) {
+            .work-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 600px) {
+            .work-page {
+                padding: 18px 0 40px;
+            }
+
+            .work-container {
+                width: min(100% - 24px, 1120px);
+            }
+
+            .work-hero {
+                min-height: 280px;
+                border-radius: 14px;
+                background-position: 55% center;
+            }
+
+            .work-hero-content {
+                padding: 25px 21px;
+            }
+
+            .work-hero p {
+                font-size: 14px;
+            }
+
+            .work-intro {
+                padding: 19px;
+            }
+
+            .work-stats {
+                gap: 9px;
+                margin-bottom: 30px;
+            }
+
+            .work-stat {
+                padding: 13px 7px;
+            }
+
+            .work-stat strong {
+                font-size: 21px;
+            }
+
+            .work-stat span {
+                font-size: 11px;
+            }
+
+            .work-grid {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            .work-card {
+                min-height: auto;
+                padding: 17px;
+            }
+
+            .work-card p {
+                margin-bottom: 14px;
+            }
+
+            .work-section {
+                margin-top: 32px;
+            }
+
+            .work-section-heading h2 {
+                font-size: 19px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .work-card,
+            .work-card-link span:last-child {
+                transition: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+        <a href="index.html" class="logo" aria-label="الصفحة الرئيسية">
+            <img src="images/logo.png" alt="دليل المغرب" loading="eager">
+        </a>
+
+        <nav class="nav-links" aria-label="القائمة الرئيسية">
+            <a href="index.html">الرئيسية</a>
+            <a href="index.html#articles">المقالات</a>
+            <a href="about.html">من نحن</a>
+            <a href="contact.html">اتصل بنا</a>
+        </nav>
+
+        <button class="menu-button" type="button" aria-label="فتح القائمة" aria-expanded="false">
+            ☰
+        </button>
+    </div>
+</header>
+
+<main class="work-page">
+    <div class="work-container">
+
+        <!-- Hero -->
+        <section class="work-hero">
+            <div class="work-hero-content">
+                <span class="work-hero-label">دليل المغرب · العمل والدراسة</span>
+
+                <h1>العمل والدراسة في المغرب</h1>
+
+                <p>
+                    كل ما تحتاج معرفته حول البحث عن عمل، حقوقك المهنية،
+                    التكوين المهني والدراسة. أدلة مبسطة تساعدك على فهم
+                    الخطوات والإجراءات واتخاذ قراراتك بوضوح.
+                </p>
+            </div>
+        </section>
+
+        <!-- Introduction -->
+        <section class="work-intro">
+            <h2>ابدأ من السؤال الذي تبحث عن إجابته</h2>
+            <p>
+                سواء كنت تبحث عن أول وظيفة، أو تريد معرفة حقوقك في العمل،
+                أو تفكر في التسجيل في التكوين المهني أو متابعة دراستك،
+                ستجد هنا شروحات منظمة تساعدك على فهم الإجراءات والوثائق
+                والجهات التي يمكنك الرجوع إليها.
+            </p>
+        </section>
+
+        <!-- Statistics -->
+        <section class="work-stats" aria-label="محتوى القسم">
+            <div class="work-stat">
+                <strong>15</strong>
+                <span>دليلاً عملياً</span>
+            </div>
+
+            <div class="work-stat">
+                <strong>04</strong>
+                <span>مجالات رئيسية</span>
+            </div>
+
+            <div class="work-stat">
+                <strong>مجاني</strong>
+                <span>الاطلاع على الأدلة</span>
+            </div>
+        </section>
+
+        <!-- Job search -->
+        <section class="work-section">
+            <div class="work-section-heading">
+                <div class="work-section-icon">💼</div>
+                <div>
+                    <h2>البحث عن العمل والتوظيف</h2>
+                    <p>خطوات تساعدك على الاستعداد للبحث عن فرصة عمل.</p>
+                </div>
+            </div>
+
+            <div class="work-grid">
+
+                <a class="work-card" href="work-01.html">
+                    <div class="work-card-top">
+                        <span class="work-number">01 / 15</span>
+                        <span class="work-card-icon">🔎</span>
+                    </div>
+                    <h3>كيفية التسجيل في أنابيك ANAPEC والاستفادة من عروض العمل</h3>
+                    <p>تعرف على طريقة التسجيل والبحث عن عروض العمل والخدمات المتاحة للباحثين عن وظيفة.</p>
+                    <div class="work-card-link">
+                        <span>اقرأ الدليل</span><span>←</span>
+                    </div>
+                </a>
+
+                <a class="work-card" href="work-02.html">
+                    <div class="work-card-top">
+                        <span class="work-number">02 / 15</span>
+                        <span class="work-card-icon">🚀</span>
+                    </div>
+                    <h3>كيف تجد أول عمل في المغرب بدون تجربة مهنية؟</h3>
+                    <p>طرق البحث عن فرص البداية وكيفية تقديم مهاراتك حتى بدون تجربة سابقة.</p>
+                    <div class="work-card-link">
+                        <span>اقرأ الدليل</span><span>←</span>
+                    </div>
+                </a>
+
+                <a class="work-card" href="work-03.html">
+                    <div class="work-card-top">
+                        <span class="work-number">03 / 15</span>
+                        <span class="work-card-icon">📄</span>
+                    </div>
+                    <h3>كيفية إعداد سيرة ذاتية CV احترافية للبحث عن عمل</h3>
+                    <p>تعرف على المعلومات الأساسية التي يجب أن يتضمنها CV وكيفية تنظيمه.</p>
+                    <div class="work-card-link">
+                        <span>اقرأ الدليل</span><span>←</span>
+                    </div>
+                </a>
+
+                <a class="work-card" href="work-04.html">
+                    <div class="work-card-top">
+                        <span class="work-number">04 / 15</span>
+                        <span class="work-card-icon">🤝</span>
+                    </div>
+                    <h3>كيف تستعد لمقابلة العمل؟</h3>
+                    <p>أسئلة شائعة ونصائح عملية للاستعداد للمقابلة وتجنب الأخطاء المتكررة.</p>
+                    <div class="work-card-link">
+                        <span>اقرأ الدليل</span><span>←</span>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Employee rights -->
+        <section class="work-section">
+            <div class="work-section-heading">
+                <div class="work-section-icon">⚖️</div>
+                <div>
+                    <h2>عقود العمل وحقوق الأجراء</h2>
+                    <p>معلومات تساعدك على فهم حقوقك والإجراءات المهنية.</p>
+                </div>
+            </div>
+
+            <div class="work-grid">
+
+                <a class="work-card" href="work-05.html">
+                    <div class="work-card-top">
+                        <span class="work-number">05 / 15</span>
+                        <span class="work-card-icon">📝</span>
+                    </div>
+                    <h3>عقد العمل في المغرب: الفرق بين CDI وCDD</h3>
+                    <p>تعرف على أنواع عقود العمل والنقاط التي ينبغي التحقق منها قبل التوقيع.</p>
+                    <div class="work-card-link">
+                        <span>اقرأ الدليل</span><span>←</span>
+                    </div>
+                </a>
+
+                <a class="work-card" href="work-06.html">
+                    <div class="work-card-top">
+                        <span class="work-number">06 / 15</span>
+                        <span class="work-card-icon">🏥</span>
+                    </div>
+                    <h3>كيف تتحقق من تصريح المشغّل بك في CNSS؟</h3>
+                    <p>تعرف على كيفية الاطلاع على وضعيتك والتصريحات المرتبطة بالضمان الاجتماعي.</p>
+                    <div class="work-card-link">
+                        <span>اقرأ الدليل</span><span>←</span>
+                    </div>
+                </a>
+
+                <a class="work-card" href="work-07.html">
+                    <div class="work-card-top">
+                        <span class="work-number">07 / 15</span>
+                        <span class="work-card-icon">💰</span>
+                    </div>
+                    <h3>ماذا تفعل إذا لم تتوصل بأجرتك في الوقت المحدد؟</h3>
+                    <p>تعرف على الخطوات التي يمكنك اتباعها والجهات التي يمكن الاستفسار لديها.</p>
+                    <div class="work-card-link">
+                        <span>اقرأ الدليل</span><span>←</span>
+                    </div>
+                </a>
+
+                <a class="work-card" href="work-08.html">
+                    <div class="work-card-top">
+                        <span class="work-number">08 / 15</span>
+                        <span class="work-card-icon">📅</span>
+                    </div>
+                    <h3>ساعات العمل والعطلة السنوية والراحة الأسبوعية</h3>
+                    <p>شرح مبسط لبعض الحقوق المرتبطة بوقت العمل والراحة والعطلة.</p>
+                    <div class="work-card-link">
+                        <span>اقرأ الدليل</span><span>←</span>
+                    </div>
+                </a>
+
+                <a class="work-card" href="work-09.html">
+                    <div class="work-card-top">
+                        <span class="work-number">09 / 15</span>
+                        <span class="work-card-icon">📌</span>
+                    </div>
+                    <h3>الطرد من العمل والاستقالة: الإجراءات والحقوق</h3>
+                    <p>تعرف على الفرق بين إنهاء العمل والاستقالة وما ينبغي الانتباه إليه.</p>
+                    <div class="work-card-link">
+                        <span>اقرأ الدليل</span><span>←</span>
+                    </div>
+                </a>
+
+                <a class="work-card" href="work-10.html">
+                    <div class="work-card-top">
+                        <span class="work-number">10 / 15</span>
+                        <span class="work-card-icon">🩺</span>
+                    </div>
+                    <h3>حادثة الشغل في المغرب: الإجراءات والحقوق</h3>
+                    <p>معلومات أولية حول التصريح بحادثة الشغل والجهات المعنية بالملف.</p>
+                    <div class="work-card-link">
+                        <span>اقرأ الدليل</span><span>←</span>
+                    </div>
+                </a>
+
+                <a class="work-card" href="work-11.html">
+                    <div class="work-card-top">
+                        <span class="work-number">11 / 15</span>
+                        <span class="work-card-icon">🎓</span>
+                    </div>
+                    <h3>التدريب في الشركات بالمغرب: اتفاقية التدريب وحقوق المتدرب</h3>
+                    <p>تعرف على طبيعة التدريب والوثائق التي ينبغي توضيحها قبل بدايته.</p>
+                    <div class="work-card-link">
+                        <span>اقرأ الدليل</span><span>←</span>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Vocational training -->
+        <section class="work-section">
+            <div class="work-section-heading">
+                <div class="work-section-icon">📚</div>
+                <div>
+                    <h2>التكوين المهني OFPPT</h2>
+                    <p>أدلة حول اختيار التكوين وشروط التسجيل والولوج.</p>
+                </div>
+            </div>
+
+            <div class="work-grid">
+
+                <a class="work-card" href="work-12.html">
+                    <div class="work-card-top">
+                        <span class="work-number">12 / 15</span>
+                        <span class="work-card-icon">🏫</span>
+                    </div>
+                    <h3>التكوين المهني OFPPT: شروط الولوج والمستويات والشعب</h3>
+                    <p>تعرف على مستويات التكوين وكيفية اختيار الشعبة المناسبة لمستواك الدراسي.</p>
+                    <div class="work-card-link">
+                        <span>اقرأ الدليل</span><span>←</span>
+                    </div>
+                </a>
+
+                <a class="work-card" href="work-13.html">
+                    <div class="work-card-top">
+                        <span class="work-number">13 / 15</span>
+                        <span class="work-card-icon">📋</span>
+                    </div>
+                    <h3>كيفية التسجيل في OFPPT والوثائق المطلوبة</h3>
+                    <p>تعرف على مراحل الترشيح والتسجيل والمعلومات التي يجب التحقق منها.</p>
+                    <div class="work-card-link">
+                        <span>اقرأ الدليل</span><span>←</span>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Study and diplomas -->
+        <section class="work-section">
+            <div class="work-section-heading">
+                <div class="work-section-icon">🎓</div>
+                <div>
+                    <h2>الدراسة والمنح والشهادات</h2>
+                    <p>معلومات تهم الطلبة والراغبين في متابعة الدراسة.</p>
+                </div>
+            </div>
+
+            <div class="work-grid">
+
+                <a class="work-card" href="work-14.html">
+                    <div class="work-card-top">
+                        <span class="work-number">14 / 15</span>
+                        <span class="work-card-icon">💡</span>
+                    </div>
+                    <h3>منحة الدراسة في المغرب: شروط الاستفادة وطريقة تقديم الطلب</h3>
+                    <p>تعرف على المعلومات الأساسية حول المنح ومراحل تقديم الطلب ومتابعته.</p>
+                    <div class="work-card-link">
+                        <span>اقرأ الدليل</span><span>←</span>
+                    </div>
+                </a>
+
+                <a class="work-card" href="work-15.html">
+                    <div class="work-card-top">
+                        <span class="work-number">15 / 15</span>
+                        <span class="work-card-icon">🌍</span>
+                    </div>
+                    <h3>معادلة الشهادات الأجنبية في المغرب: الوثائق والإجراءات</h3>
+                    <p>تعرف على المسطرة العامة والجهات التي يمكن الرجوع إليها لمعادلة الشهادة.</p>
+                    <div class="work-card-link">
+                        <span>اقرأ الدليل</span><span>←</span>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Notice -->
+        <aside class="work-notice">
+            <div class="work-notice-icon">ℹ️</div>
+            <div>
+                <h2>ملاحظة حول المعلومات المنشورة</h2>
+                <p>
+                    قد تختلف شروط العمل والتسجيل والمنح والإجراءات حسب الحالة
+                    والجهة المعنية، كما يمكن أن تتغير مع مرور الوقت. لذلك ننصح
+                    بالرجوع إلى المصادر الرسمية للتحقق من آخر المعلومات قبل
+                    تقديم أي طلب أو اتخاذ أي إجراء.
+                </p>
+            </div>
+        </aside>
+
+        <section class="work-bottom">
+            <h2>المعلومة الواضحة تساعدك على اتخاذ الخطوة المناسبة</h2>
+            <p>
+                تصفح الأدلة حسب الموضوع، وتعرف على الإجراءات والوثائق
+                والجهات التي يمكنك الرجوع إليها.
+            </p>
+        </section>
+
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© <span id="current-year">2026</span> دليل المغرب — جميع الحقوق محفوظة.</p>
+
+        <div class="footer-links">
+            <a href="about.html">من نحن</a>
+            <a href="contact.html">اتصل بنا</a>
+            <a href="privacy-policy.html">سياسة الخصوصية</a>
+            <a href="terms.html">شروط الاستخدام</a>
+        </div>
+    </div>
+</footer>
+
+<script src="js/app.js"></script>
+
+<script>
+    const yearElement = document.getElementById("current-year");
+
+    if (yearElement) {
+        yearElement.textContent = new Date().getFullYear();
+    }
+</script>
+
+</body>
+</html>
