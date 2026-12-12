@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>بوابة SIMPL للضرائب بالمغرب: كيفاش تدخل وتدبر التصريحات؟</title>
+    <meta name="description" content="شرح عملي لبوابة SIMPL بالمغرب: الفرق بين SIMPL-IR وSIMPL-IS وSIMPL-TVA، الانخراط والدخول، التصريح والأداء الإلكتروني، الحساب الضريبي، والمساعدة عند المشاكل.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Hassani Tools">
+    <link rel="canonical" href="https://hassani-tv.site/eservice-11.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="بوابة SIMPL للضرائب بالمغرب: كيفاش تدخل وتدبر التصريحات؟">
+    <meta property="og:description" content="شرح خدمات SIMPL-IR وSIMPL-IS وSIMPL-TVA وطريقة التصريح والأداء الضريبي عبر الإنترنت.">
+    <meta property="og:url" content="https://hassani-tv.site/eservice-11.html">
+    <meta property="og:site_name" content="Hassani Tools">
+    <meta property="og:locale" content="ar_MA">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="بوابة SIMPL للضرائب بالمغرب: كيفاش تدخل وتدبر التصريحات؟">
+    <meta name="twitter:description" content="شرح خدمات SIMPL-IR وSIMPL-IS وSIMPL-TVA وطريقة التصريح والأداء الضريبي عبر الإنترنت.">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google AdSense -->
+    <script async
+        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6541657840288379"
+        crossorigin="anonymous"></script>
+
+    <style>
+        .simpl-article {
+            --brown: #8b6547;
+            --brown-dark: #69250d;
+            --brown-light: #f6eee8;
+            --text: #292521;
+            --muted: #746e67;
+            --border: #e9e1da;
+            background: #faf9f7;
+            color: var(--text);
+            font-family: "Tajawal", Arial, sans-serif;
+            line-height: 1.9;
+            min-height: 100vh;
+        }
+
+        .simpl-article *,
+        .simpl-article *::before,
+        .simpl-article *::after {
+            box-sizing: border-box;
+        }
+
+        .simpl-wrap {
+            width: min(900px, calc(100% - 36px));
+            margin-inline: auto;
+        }
+
+        .simpl-header {
+            background: #fff;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .simpl-header-inner {
+            width: min(1120px, calc(100% - 36px));
+            min-height: 70px;
+            margin-inline: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .simpl-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            color: var(--brown-dark) !important;
+            font-size: 19px;
+            font-weight: 900;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .simpl-brand img {
+            width: 38px;
+            height: 38px;
+            object-fit: contain;
+        }
+
+        .simpl-nav {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 19px;
+        }
+
+        .simpl-nav a {
+            color: #625c56 !important;
+            font-size: 13px;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .simpl-nav a:hover,
+        .simpl-nav a.active {
+            color: var(--brown-dark) !important;
+        }
+
+        .simpl-header-button {
+            padding: 9px 14px;
+            border-radius: 7px;
+            background: var(--brown-dark);
+            color: #fff !important;
+            font-size: 12px;
+            font-weight: 800;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .simpl-hero {
+            padding: 23px 0 27px;
+            background: #fff;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .simpl-breadcrumb {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+            padding-top: 18px;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .simpl-breadcrumb a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        .simpl-category {
+            display: inline-block;
+            margin: 12px 0 10px;
+            padding: 4px 11px;
+            border-radius: 5px;
+            background: var(--brown-light);
+            color: var(--brown-dark);
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        .simpl-title {
+            margin: 0 0 12px;
+            color: #28231f;
+            font-size: clamp(26px, 4vw, 36px);
+            line-height: 1.55;
+            font-weight: 900;
+        }
+
+        .simpl-intro {
+            max-width: 800px;
+            margin: 0;
+            color: var(--muted);
+            font-size: 16px;
+            line-height: 2;
+        }
+
+        .simpl-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+            color: #8a8179;
+            font-size: 11px;
+        }
+
+        .simpl-content {
+            padding: 28px 0 50px;
+        }
+
+        .simpl-body {
+            padding: 27px;
+            border: 1px solid var(--border);
+            border-radius: 11px;
+            background: #fff;
+        }
+
+        .simpl-body h2 {
+            margin: 32px 0 12px;
+            padding-right: 12px;
+            border-right: 3px solid var(--brown);
+            color: #302820;
+            font-size: 23px;
+            line-height: 1.6;
+        }
+
+        .simpl-body h2:first-child {
+            margin-top: 0;
+        }
+
+        .simpl-body h3 {
+            margin: 23px 0 8px;
+            color: #3b3028;
+            font-size: 18px;
+        }
+
+        .simpl-body p {
+            margin: 0 0 15px;
+            color: #514b45;
+            font-size: 15px;
+        }
+
+        .simpl-body a {
+            color: var(--brown-dark);
+            font-weight: 800;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            overflow-wrap: anywhere;
+        }
+
+        .simpl-body ul,
+        .simpl-body ol {
+            margin: 10px 0 19px;
+            padding-right: 24px;
+            color: #514b45;
+            font-size: 15px;
+        }
+
+        .simpl-body li {
+            margin-bottom: 8px;
+            padding-right: 3px;
+        }
+
+        .simpl-note,
+        .simpl-warning,
+        .simpl-success {
+            margin: 19px 0;
+            padding: 16px 18px;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+        .simpl-note {
+            border-right: 3px solid var(--brown);
+            background: #f7f1eb;
+            color: #574537;
+        }
+
+        .simpl-warning {
+            border-right: 3px solid #c18a3c;
+            background: #fff8e9;
+            color: #70572d;
+        }
+
+        .simpl-success {
+            border-right: 3px solid #4b9460;
+            background: #eef7f0;
+            color: #345640;
+        }
+
+        .simpl-note strong,
+        .simpl-warning strong,
+        .simpl-success strong {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .simpl-answer {
+            margin: 19px 0;
+            padding: 17px 19px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background: #fcfaf8;
+            color: #514b45;
+        }
+
+        .simpl-answer strong {
+            display: block;
+            margin-bottom: 6px;
+            color: var(--brown-dark);
+        }
+
+        .simpl-toc {
+            margin: 22px 0 28px;
+            padding: 19px 21px;
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            background: #fcfaf8;
+        }
+
+        .simpl-toc h2 {
+            margin: 0 0 11px !important;
+            padding: 0 !important;
+            border: 0 !important;
+            color: #3c3027;
+            font-size: 18px !important;
+        }
+
+        .simpl-toc ol {
+            margin: 0;
+            padding-right: 22px;
+        }
+
+        .simpl-toc li {
+            margin-bottom: 5px;
+            font-size: 13px;
+        }
+
+        .simpl-toc a {
+            color: #68513f;
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .simpl-steps {
+            display: grid;
+            gap: 12px;
+            margin: 17px 0 20px;
+        }
+
+        .simpl-step {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 14px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background: #fff;
+        }
+
+        .simpl-step-number {
+            flex: 0 0 31px;
+            width: 31px;
+            height: 31px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 7px;
+            background: var(--brown-light);
+            color: var(--brown-dark);
+            font-weight: 900;
+            font-size: 13px;
+        }
+
+        .simpl-step-content {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .simpl-step-content strong {
+            display: block;
+            margin-bottom: 3px;
+            color: #382e26;
+            font-size: 14px;
+        }
+
+        .simpl-step-content p {
+            margin: 0;
+            font-size: 13px;
+        }
+
+        .simpl-table-wrap {
+            width: 100%;
+            margin: 17px 0 22px;
+            overflow-x: auto;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+
+        .simpl-table {
+            width: 100%;
+            min-width: 520px;
+            border-collapse: collapse;
+            font-size: 13px;
+        }
+
+        .simpl-table th {
+            padding: 12px;
+            background: #f5eee8;
+            color: #573d2b;
+            text-align: right;
+        }
+
+        .simpl-table td {
+            padding: 12px;
+            border-top: 1px solid var(--border);
+            color: #514b45;
+            vertical-align: top;
+        }
+
+        .simpl-faq {
+            margin-top: 30px;
+        }
+
+        .simpl-faq-item {
+            margin-bottom: 10px;
+            padding: 15px 17px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background: #fff;
+        }
+
+        .simpl-faq-item h3 {
+            margin: 0 0 7px;
+            color: #382e26;
+            font-size: 15px;
+        }
+
+        .simpl-faq-item p {
+            margin: 0;
+            color: #625b54;
+            font-size: 13px;
+        }
+
+        .simpl-related {
+            margin-top: 25px;
+            padding: 20px;
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            background: #fcfaf8;
+        }
+
+        .simpl-related h2 {
+            margin: 0 0 12px;
+            padding: 0;
+            border: 0;
+            font-size: 19px;
+        }
+
+        .simpl-related-links {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 9px;
+        }
+
+        .simpl-related-links a {
+            display: block;
+            padding: 11px 13px;
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            background: #fff;
+            color: #5c4533;
+            font-size: 13px;
+            text-decoration: none;
+        }
+
+        .simpl-author {
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .simpl-footer {
+            padding: 25px 0;
+            border-top: 1px solid var(--border);
+            background: #fff;
+            color: var(--muted);
+            text-align: center;
+            font-size: 12px;
+        }
+
+        .simpl-footer p {
+            margin: 5px 0;
+        }
+
+        .simpl-footer a {
+            color: var(--brown-dark);
+            text-decoration: none;
+        }
+
+        @media (max-width: 760px) {
+            .simpl-header-button {
+                display: none;
+            }
+
+            .simpl-nav {
+                gap: 11px;
+            }
+
+            .simpl-related-links {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 520px) {
+            .simpl-header-inner {
+                width: calc(100% - 24px);
+                flex-wrap: wrap;
+                padding: 10px 0;
+            }
+
+            .simpl-nav {
+                width: 100%;
+                justify-content: center;
+                padding-bottom: 4px;
+            }
+
+            .simpl-wrap {
+                width: calc(100% - 24px);
+            }
+
+            .simpl-body {
+                padding: 17px;
+            }
+
+            .simpl-title {
+                font-size: 25px;
+            }
+
+            .simpl-intro {
+                font-size: 14px;
+            }
+
+            .simpl-body h2 {
+                font-size: 20px;
+            }
+
+            .simpl-body p,
+            .simpl-body ul,
+            .simpl-body ol {
+                font-size: 14px;
+            }
+
+            .simpl-meta {
+                gap: 8px;
+            }
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "بوابة SIMPL للضرائب بالمغرب: كيفاش تدخل وتدبر التصريحات؟",
+        "description": "دليل عملي حول خدمات SIMPL-IR وSIMPL-IS وSIMPL-TVA وطريقة الانخراط والتصريح والأداء وتتبع الحساب الضريبي.",
+        "inLanguage": "ar-MA",
+        "dateModified": "2026-12-12",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://hassani-tv.site/eservice-11.html"
+        },
+        "author": {
+            "@type": "Organization",
+            "name": "Hassani Tools",
+            "url": "https://hassani-tv.site/"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Hassani Tools",
+            "url": "https://hassani-tv.site/"
+        },
+        "articleSection": "الخدمات الإلكترونية",
+        "keywords": [
+            "SIMPL المغرب",
+            "بوابة الضرائب",
+            "SIMPL-IR",
+            "SIMPL-IS",
+            "SIMPL-TVA",
+            "التصريح الضريبي الإلكتروني",
+            "المديرية العامة للضرائب"
+        ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "الرئيسية",
+                "item": "https://hassani-tv.site/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "الخدمات الإلكترونية",
+                "item": "https://hassani-tv.site/eservices.html"
+            },
+            {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "بوابة SIMPL للضرائب",
+                "item": "https://hassani-tv.site/eservice-11.html"
+            }
+        ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "شنو هي بوابة SIMPL؟",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "هي مجموعة الخدمات الضريبية الإلكترونية التابعة للمديرية العامة للضرائب، وكتسمح للملزمين المعنيين بتقديم التصريحات وأداء الضرائب والاطلاع على بعض المعلومات."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "واش SIMPL مخصص غير للشركات؟",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "لا. كاينة فضاءات للأفراد وأخرى للمهنيين والشركات، حسب نوع الضريبة والوضعية الضريبية."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "شنو الفرق بين SIMPL-IR وSIMPL-IS؟",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "SIMPL-IR مرتبط بالضريبة على الدخل، وSIMPL-IS مرتبط بالضريبة على الشركات."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "واش SIMPL-TVA مخصص للضريبة على القيمة المضافة؟",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "نعم، هو الفضاء المرتبط بالتصريحات والأداءات الإلكترونية الخاصة بالضريبة على القيمة المضافة بالنسبة للملزمين المعنيين."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "كيفاش نحصل على حساب SIMPL؟",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "المسطرة كتختلف حسب نوع الملزم والخدمة. ابدأ من بوابة DGI واختار خدمة الانخراط المناسبة، أو تواصل مع المديرية الجهوية للضرائب لمعرفة الوثائق والإجراءات المطلوبة."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "واش الأداء الضريبي ممكن يكون إلكترونياً؟",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "نعم، خدمات SIMPL كتتيح الأداء الإلكتروني بالنسبة للضرائب والعمليات المؤهلة، حسب الخدمة وطريقة الأداء المتاحة."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "واش نقدر نشوف وضعيتي الضريبية عبر الإنترنت؟",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "خدمة SIMPL compte fiscal كتتيح للمنخرطين الاطلاع على معلومات الحساب والوضعية الضريبية حسب الخدمات المتاحة."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "واش جميع الناس خاصهم يقدمو نفس التصريحات؟",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "لا. نوع التصريحات والآجال كيتحدد حسب طبيعة الدخل أو النشاط والنظام الضريبي والوضعية القانونية للملزم."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "شنو ندير إذا نسيت كلمة المرور؟",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "استعمل وسيلة استرجاع الحساب المتاحة فصفحة الدخول، أو تواصل مع DGI عبر قنوات المساعدة الرسمية إذا ما قدرتيش تسترجع الولوج."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "فين نلقى المساعدة إذا واجهت مشكل؟",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "حسب المعلومات المنشورة من طرف وزارة الاقتصاد والمالية، يمكن التواصل مع مركز المعلومات التابع للمديرية العامة للضرائب عبر الهاتف 05 37 27 37 27 أو عبر البريد SIMPL@tax.gov.ma."
+                }
+            }
+        ]
+    }
+    </script>
+</head>
+
+<body>
+
+<header class="simpl-header">
+    <div class="simpl-header-inner">
+        <a href="index.html" class="simpl-brand">
+            <img src="images/logo.png" alt="شعار Hassani Tools">
+            <span>Hassani Tools</span>
+        </a>
+
+        <nav class="simpl-nav" aria-label="القائمة الرئيسية">
+            <a href="index.html">الرئيسية</a>
+            <a href="eservices.html" class="active">الخدمات الإلكترونية</a>
+            <a href="taxes.html">الضرائب</a>
+            <a href="about.html">من نحن</a>
+        </nav>
+
+        <a href="documents.html" class="simpl-header-button">استكشف الوثائق ←</a>
+    </div>
+</header>
+
+<main class="simpl-article">
+
+    <section class="simpl-hero">
+        <div class="simpl-wrap">
+
+            <nav class="simpl-breadcrumb" aria-label="مسار الصفحة">
+                <a href="index.html">الرئيسية</a>
+                <span>←</span>
+                <a href="eservices.html">الخدمات الإلكترونية</a>
+                <span>←</span>
+                <span>بوابة SIMPL للضرائب</span>
+            </nav>
+
+            <div class="simpl-category">الخدمات الإلكترونية والضرائب</div>
+
+            <h1 class="simpl-title">
+                بوابة SIMPL للضرائب بالمغرب: كيفاش تدخل وتدبر التصريحات؟
+            </h1>
+
+            <p class="simpl-intro">
+                محتاج تقدم تصريح ضريبي أو تخلص ضريبة مرتبطة بالنشاط ديالك؟ المديرية العامة للضرائب (DGI) كتتيح خدمات إلكترونية تحت اسم SIMPL، كتسمح للملزمين المعنيين بتدبير عدد من الإجراءات عن بُعد. فهاد الدليل غادي تعرف الفرق بين SIMPL-IR وSIMPL-IS وSIMPL-TVA، كيفاش توصل للفضاء المناسب، وشنو خاصك تراجع قبل إرسال أي تصريح أو أداء.
+            </p>
+
+            <div class="simpl-meta">
+                <span>القسم: الخدمات الإلكترونية</span>
+                <span>مدة القراءة: 9 دقائق</span>
+                <span>آخر مراجعة: دجنبر 2026</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="simpl-content">
+        <div class="simpl-wrap">
+
+            <article class="simpl-body">
+
+                <div class="simpl-answer">
+                    <strong>الجواب باختصار:</strong>
+                    SIMPL هي مجموعة الخدمات الضريبية الإلكترونية التابعة للمديرية العامة للضرائب (DGI)، وكتلقاها فالموقع الرسمي
+                    <a href="https://www.tax.gov.ma/" target="_blank" rel="noopener noreferrer">tax.gov.ma</a>
+                    تحت قسم Téléservices SIMPL. كاينة فضاءات حسب نوع الضريبة: SIMPL-IR للضريبة على الدخل، SIMPL-IS للضريبة على الشركات، وSIMPL-TVA للضريبة على القيمة المضافة. حدد الضريبة المعنية بيك أولاً، ثم اختار الفضاء المناسب.
+                </div>
+
+                <div class="simpl-toc">
+                    <h2>محتويات المقال</h2>
+                    <ol>
+                        <li><a href="#definition">شنو هي بوابة SIMPL؟</a></li>
+                        <li><a href="#services">شنو الخدمات المتوفرة؟</a></li>
+                        <li><a href="#choose">كيفاش تختار الخدمة المناسبة؟</a></li>
+                        <li><a href="#access">كيفاش تدخل إلى بوابة SIMPL؟</a></li>
+                        <li><a href="#adhesion">كيفاش تدير الانخراط لأول مرة؟</a></li>
+                        <li><a href="#declaration">كيفاش تقدم تصريح ضريبي؟</a></li>
+                        <li><a href="#payment">كيفاش تدير الأداء الإلكتروني؟</a></li>
+                        <li><a href="#account">كيفاش تشوف الحساب الضريبي؟</a></li>
+                        <li><a href="#attestation">كيفاش تحصل على شهادة ضريبية؟</a></li>
+                        <li><a href="#deadlines">كيفاش تعرف الآجال الضريبية؟</a></li>
+                        <li><a href="#digital">الشركات الأجنبية والخدمات الرقمية</a></li>
+                        <li><a href="#problems">المشاكل الشائعة والحلول</a></li>
+                        <li><a href="#security">نصائح لحماية الحساب</a></li>
+                        <li><a href="#faq">الأسئلة الشائعة</a></li>
+                    </ol>
+                </div>
+
+                <h2 id="definition">1. شنو هي بوابة SIMPL للضرائب؟</h2>
+
+                <p>
+                    SIMPL هو اختصار لخدمات الضرائب عبر الإنترنت (Service des Impôts en Ligne)، وكتوفرها المديرية العامة للضرائب باش يقدر الملزمون يديرو عدداً من الإجراءات الضريبية إلكترونياً، بلا ما يتنقلو للإدارة فكل عملية.
+                </p>
+
+                <p>
+                    حسب نوع الحساب والضريبة المعنية، كتسمح الخدمات بتقديم التصريحات، أداء بعض الضرائب، الاطلاع على معلومات الحساب الضريبي، واسترجاع بعض الشهادات إلكترونياً. وحسب مصادر متخصصة، التصريح والأداء الإلكترونيان أصبحا إلزاميين فالضرائب الرئيسية (IS وIR وTVA) منذ 2017، لكن تحقق دائماً من وضعيتك عند DGI.
+                </p>
+
+                <div class="simpl-note">
+                    <strong>مهم تعرف:</strong>
+                    SIMPL ماشي خدمة واحدة بنفس الطريقة لجميع الناس. كاينين فضاءات وخدمات مختلفة، والولوج ليها كيتحدد حسب نوع الملزم والضريبة المعنية.
+                </div>
+
+                <h2 id="services">2. شنو هي أهم خدمات SIMPL؟</h2>
+
+                <div class="simpl-table-wrap">
+                    <table class="simpl-table">
+                        <thead>
+                            <tr>
+                                <th>الخدمة</th>
+                                <th>الاستعمال الرئيسي</th>
+                                <th>الفئة المعنية</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>SIMPL-IR</td>
+                                <td>التصريحات والأداءات المرتبطة بالضريبة على الدخل.</td>
+                                <td>الأشخاص والمهنيون المعنيون بالضريبة على الدخل.</td>
+                            </tr>
+                            <tr>
+                                <td>SIMPL-IS</td>
+                                <td>التصريحات والأداءات المرتبطة بالضريبة على الشركات.</td>
+                                <td>الشركات الخاضعة للضريبة على الشركات.</td>
+                            </tr>
+                            <tr>
+                                <td>SIMPL-TVA</td>
+                                <td>التصريح والأداء الإلكترونيان للضريبة على القيمة المضافة.</td>
+                                <td>الملزمون بالضريبة على القيمة المضافة.</td>
+                            </tr>
+                            <tr>
+                                <td>SIMPL compte fiscal</td>
+                                <td>الاطلاع على معلومات الحساب والوضعية الضريبية.</td>
+                                <td>المنخرطون فالخدمة.</td>
+                            </tr>
+                            <tr>
+                                <td>SIMPL-Attestation</td>
+                                <td>استخراج بعض الشهادات الضريبية إلكترونياً.</td>
+                                <td>المؤهلون حسب نوع الشهادة.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    الأسماء والفضاءات ممكن تتبدل مع تحديثات البوابة. المرجع هو قسم Téléservices SIMPL فالموقع الرسمي للمديرية العامة للضرائب.
+                </p>
+
+                <h2 id="choose">3. كيفاش تختار الخدمة الضريبية المناسبة؟</h2>
+
+                <p>
+                    قبل ما تدخل للبوابة، حدد نوع الضريبة اللي باغي تدبرها. اختيار فضاء غير مناسب ممكن يخليك ما تلقاش التصريح اللي محتاج.
+                </p>
+
+                <h3>إذا كنت معني بالضريبة على الدخل</h3>
+                <p>
+                    SIMPL-IR مخصص للتصريحات المرتبطة بالضريبة على الدخل، حسب طبيعة الدخل والقواعد المطبقة. مثلاً، DGI أعلنت فسنة 2026 أن التصريح بالدخل الإجمالي كان خاص يتقدم قبل فاتح ماي عبر الفضاء المخصص.
+                </p>
+
+                <h3>إذا كنت كتدبر ضريبة شركة</h3>
+                <p>
+                    SIMPL-IS هو الفضاء المرتبط بالضريبة على الشركات، وكيهم الشركات الخاضعة ليها حسب شكلها القانوني ونظامها الضريبي.
+                </p>
+
+                <h3>إذا كنت معني بالضريبة على القيمة المضافة</h3>
+                <p>
+                    SIMPL-TVA مخصص للتصريحات والأداءات المتعلقة بالضريبة على القيمة المضافة بالنسبة للملزمين المعنيين.
+                </p>
+
+                <div class="simpl-warning">
+                    <strong>تنبيه:</strong>
+                    الالتزام الضريبي كيتحدد حسب النشاط والوضعية القانونية والضريبية والفترة المعنية، ماشي غير حسب اسم الخدمة. إذا ما كنتيش متأكد، استفسر من DGI أو من محاسب مؤهل قبل إرسال التصريح.
+                </div>
+
+                <h2 id="access">4. كيفاش تدخل إلى بوابة SIMPL؟</h2>
+
+                <div class="simpl-steps">
+
+                    <div class="simpl-step">
+                        <span class="simpl-step-number">1</span>
+                        <div class="simpl-step-content">
+                            <strong>افتح الموقع الرسمي للضرائب</strong>
+                            <p>
+                                توجه إلى <a href="https://www.tax.gov.ma/" target="_blank" rel="noopener noreferrer">www.tax.gov.ma</a> وتأكد من العنوان.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="simpl-step">
+                        <span class="simpl-step-number">2</span>
+                        <div class="simpl-step-content">
+                            <strong>اختار Téléservices SIMPL</strong>
+                            <p>
+                                من واجهة الموقع، قلب على قسم الخدمات الإلكترونية SIMPL.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="simpl-step">
+                        <span class="simpl-step-number">3</span>
+                        <div class="simpl-step-content">
+                            <strong>حدد الفضاء المناسب</strong>
+                            <p>
+                                اختار فضاء الأفراد أو الفضاء المهني، حسب صفتك ووضعيتك.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="simpl-step">
+                        <span class="simpl-step-number">4</span>
+                        <div class="simpl-step-content">
+                            <strong>اختار الخدمة المطلوبة</strong>
+                            <p>
+                                حدد SIMPL-IR أو SIMPL-IS أو SIMPL-TVA أو الخدمة الأخرى اللي كتحتاجها.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="simpl-step">
+                        <span class="simpl-step-number">5</span>
+                        <div class="simpl-step-content">
+                            <strong>سجل الدخول</strong>
+                            <p>
+                                استعمل بيانات الدخول ديالك إذا كنت منخرطاً، واتبع تعليمات التحقق المعروضة فالصفحة.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <h2 id="adhesion">5. كيفاش تدير الانخراط فـ SIMPL لأول مرة؟</h2>
+
+                <p>
+                    إذا ما عندكش حساب، خاصك تكمل مسطرة الانخراط المناسبة لنوع الملزم والخدمة. الانخراط ماشي دائماً بنفس الخطوات للأفراد والشركات.
+                </p>
+
+                <h3>بالنسبة للأفراد</h3>
+                <p>
+                    بعض الخدمات الموجهة للأفراد كتتيح الانخراط عبر خدمة SIMPL-Adhésion. وكاينة كذلك، حسب DGI، خدمات للتعريف عن بُعد لبعض الأشخاص غير المسجلين سابقاً. المسطرة والشروط كتختلف حسب الحالة، لذلك اتبع التعليمات المعروضة فالموقع الرسمي.
+                </p>
+
+                <h3>بالنسبة للشركات والمهنيين</h3>
+                <p>
+                    صفحة الانخراط عند DGI كتوضح أن بعض الملزمين خاصهم يودعو ملف الانخراط لدى المديرية الجهوية للضرائب التابعة لمقر الشركة، ثم يكملو إحداث الحساب والمستخدمين المخولين بالتصريح والأداء. الوثائق المطلوبة كتختلف، لذلك ما تعتمدش على لائحة عامة.
+                </p>
+
+                <div class="simpl-warning">
+                    <strong>مهم:</strong>
+                    ما تعطيش بياناتك الضريبية لوسيط كيعرض عليك "فتح حساب SIMPL" بمقابل قبل ما تتأكد من هويته. الانخراط كيتم عبر DGI.
+                </div>
+
+                <h2 id="declaration">6. كيفاش تقدم تصريح ضريبي إلكترونياً؟</h2>
+
+                <p>
+                    من بعد الحصول على بيانات الدخول، تقدر تدخل للخدمة المناسبة وتبدأ إعداد التصريح. الخطوات الدقيقة كتختلف حسب نوع الضريبة والفترة والنموذج.
+                </p>
+
+                <div class="simpl-steps">
+
+                    <div class="simpl-step">
+                        <span class="simpl-step-number">1</span>
+                        <div class="simpl-step-content">
+                            <strong>حدد نوع التصريح والفترة</strong>
+                            <p>
+                                تأكد من نوع الضريبة والفترة المعنية، وواش التصريح دوري أو سنوي.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="simpl-step">
+                        <span class="simpl-step-number">2</span>
+                        <div class="simpl-step-content">
+                            <strong>دخل للحساب الصحيح</strong>
+                            <p>
+                                استعمل الفضاء المرتبط بالضريبة المعنية، وما تستعملش حساب شخص آخر.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="simpl-step">
+                        <span class="simpl-step-number">3</span>
+                        <div class="simpl-step-content">
+                            <strong>اختار التصريح المناسب</strong>
+                            <p>
+                                راجع النماذج المتاحة والفترة الضريبية قبل البدء.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="simpl-step">
+                        <span class="simpl-step-number">4</span>
+                        <div class="simpl-step-content">
+                            <strong>عمر المعلومات المطلوبة</strong>
+                            <p>
+                                دخل المعطيات المالية والضريبية اعتماداً على الوثائق والسجلات الصحيحة.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="simpl-step">
+                        <span class="simpl-step-number">5</span>
+                        <div class="simpl-step-content">
+                            <strong>راجع التصريح قبل الإرسال</strong>
+                            <p>
+                                تحقق من الأرقام والفترة المختارة، وصحح أي خطأ قبل التأكيد.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="simpl-step">
+                        <span class="simpl-step-number">6</span>
+                        <div class="simpl-step-content">
+                            <strong>أرسل واحتفظ بالإثبات</strong>
+                            <p>
+                                بعد الإرسال، احتفظ بوصل الإيداع أو رقم المرجع أو الوثيقة اللي كتأكد تسجيل العملية.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <h2 id="payment">7. كيفاش تدير الأداء الإلكتروني للضرائب؟</h2>
+
+                <p>
+                    بعض خدمات SIMPL كتسمح بالأداء الإلكتروني للضرائب المرتبطة بالتصريحات أو بإشعارات الإدارة، حسب الخدمة والوضعية. كاين فرق بين الأداء المرتبط بتصريح قدمتيه، والأداء المرتبط بإشعار أو أمر بالمداخيل صادر عن الإدارة.
+                </p>
+
+                <p>قبل تأكيد أي أداء، راجع:</p>
+
+                <ul>
+                    <li>نوع الضريبة أو الرسم.</li>
+                    <li>الفترة أو المرجع المرتبط بالأداء.</li>
+                    <li>المبلغ الظاهر فالمنصة.</li>
+                    <li>المعلومات الخاصة بالملزم أو الشركة.</li>
+                    <li>وسيلة الأداء المعروضة فالخدمة الرسمية.</li>
+                </ul>
+
+                <div class="simpl-note">
+                    <strong>احتفظ بوصل الأداء:</strong>
+                    بعد إتمام العملية، حمل أو خزن الإثبات الإلكتروني المتاح. غادي تحتاجو إلا بغيتي تراجع العملية أو تتواصل مع الإدارة بخصوصها.
+                </div>
+
+                <h2 id="account">8. كيفاش تشوف الحساب الضريبي ديالك؟</h2>
+
+                <p>
+                    خدمة SIMPL compte fiscal مخصصة للمنخرطين، وكتسمح بالاطلاع على معلومات مرتبطة بالحساب والوضعية الضريبية، حسب الخدمات المتاحة للحساب.
+                </p>
+
+                <ol>
+                    <li>دخل لبوابة DGI الرسمية.</li>
+                    <li>اختار Téléservices SIMPL.</li>
+                    <li>قلب على SIMPL compte fiscal.</li>
+                    <li>سجل الدخول ببيانات الحساب.</li>
+                    <li>راجع المعلومات وتأكد من الفترة والمرجع.</li>
+                </ol>
+
+                <h2 id="attestation">9. كيفاش تحصل على شهادة ضريبية إلكترونياً؟</h2>
+
+                <p>
+                    DGI كتتيح، للمنخرطين المؤهلين، طلب بعض الشهادات إلكترونياً عبر خدمات SIMPL. وحسب المعلومات المنشورة من طرف وزارة الاقتصاد والمالية، كاين من بين هاد الشهادات شهادة الإقامة الضريبية وبعض الشهادات الأخرى.
+                </p>
+
+                <div class="simpl-warning">
+                    <strong>ملاحظة:</strong>
+                    ماشي كل الشهادات متاحة لجميع المستخدمين. بعضها مخصص لفئات معينة أو كيتطلب شروطاً خاصة، فاختار نوع الوثيقة الصحيح واتبع الشروط المعروضة فالخدمة.
+                </div>
+
+                <h2 id="deadlines">10. كيفاش تعرف الآجال الضريبية؟</h2>
+
+                <p>
+                    احترام الآجال من أهم الأمور فالتصريحات الضريبية. لكن ما كاينش تاريخ واحد للجميع: كل ضريبة عندها آجالها، وكتختلف حسب الملزم والنظام الضريبي والفترة.
+                </p>
+
+                <ul>
+                    <li>راجع الإعلانات والتنبيهات المنشورة فبوابة DGI.</li>
+                    <li>حدد نوع الضريبة والتصريح المطلوب منك.</li>
+                    <li>تأكد من السنة أو الفترة الضريبية المعنية.</li>
+                    <li>راجع المدونة العامة للضرائب أو استشر محاسباً مؤهلاً.</li>
+                    <li>احتفظ بإثبات الإيداع والأداء.</li>
+                </ul>
+
+                <h2 id="digital">11. الشركات الأجنبية والخدمات الرقمية</h2>
+
+                <p>
+                    DGI أطلقت فالفضاء ديال SIMPL منصة اسمها <strong>Taxation on Digital Services</strong>، موجهة للجهات غير المقيمة اللي كتقدم خدمات رقمية عن بُعد لزبناء بالمغرب غير خاضعين للـ TVA. هاد المنصة كتسمح بالتسجيل والتصريح وأداء الضريبة المرتبطة بهاد الخدمات، وكاين دليل للاستعمال منشور فالبوابة. إذا كنت ممثلاً لشركة أجنبية، تحقق من شروط الخدمة فالموقع الرسمي.
+                </p>
+
+                <h2 id="problems">12. المشاكل الشائعة أثناء استعمال SIMPL</h2>
+
+                <h3>نسيت كلمة المرور أو بيانات الدخول</h3>
+                <p>
+                    استعمل وسيلة استرجاع الحساب إذا كانت متاحة فصفحة الدخول. إذا ما قدرتيش تسترجع الولوج، تواصل مع DGI عبر قنوات المساعدة الرسمية.
+                </p>
+
+                <h3>ما وصلنيش رمز أو رسالة التفعيل</h3>
+                <p>
+                    راجع البريد الإلكتروني المسجل، بما فيه مجلد الرسائل غير المرغوب فيها، وتأكد من العنوان. إذا بقى المشكل، تواصل مع الإدارة الضريبية.
+                </p>
+
+                <h3>ما لقيتش التصريح اللي محتاج</h3>
+                <p>
+                    ممكن تكون دخلت لفضاء غير مناسب، أو أن النموذج غير متاح لحسابك أو للفترة اللي اخترتي. راجع نوع الضريبة وصفتك.
+                </p>
+
+                <h3>ظهر خطأ أثناء إرسال التصريح</h3>
+                <p>
+                    راجع الحقول الإلزامية وتأكد أن المعلومات متوافقة مع النموذج. إذا استمر الخطأ، احتفظ برسالة الخطأ (لقطة شاشة) وتواصل مع الدعم.
+                </p>
+
+                <h3>الأداء ما بانش فالحساب</h3>
+                <p>
+                    احتفظ بوصل العملية وراجع المرجع والمبلغ والتاريخ. إذا ما ظهرتش بعد المدة المعروضة فالخدمة، تواصل مع DGI وقدم الإثبات.
+                </p>
+
+                <h3>فين نلقى المساعدة؟</h3>
+                <p>
+                    حسب المعلومات المنشورة من طرف وزارة الاقتصاد والمالية، يمكن التواصل مع مركز المعلومات التابع لـ DGI عبر الهاتف على الرقم
+                    <strong>05 37 27 37 27</strong>
+                    أو عبر البريد
+                    <a href="mailto:SIMPL@tax.gov.ma">SIMPL@tax.gov.ma</a>.
+                    قد تتبدل بيانات الاتصال، فتحقق منها فالموقع الرسمي.
+                </p>
+
+                <div class="simpl-note">
+                    <strong>قبل الاتصال:</strong>
+                    حضر نوع الخدمة، ومرجع الطلب أو التصريح، ووصفاً واضحاً للمشكل. ما ترسلش كلمة المرور أو رموز التحقق عبر البريد.
+                </div>
+
+                <h2 id="security">13. نصائح لحماية حسابك الضريبي</h2>
+
+                <ul>
+                    <li>دخل دائماً من الموقع الرسمي للمديرية العامة للضرائب.</li>
+                    <li>ما تشاركش كلمة المرور مع أي شخص.</li>
+                    <li>ما تعطيش رموز التحقق لأي جهة غير موثوقة.</li>
+                    <li>تجنب الروابط اللي توصل من مصادر مجهولة (رسائل أو إيميلات).</li>
+                    <li>راجع البيانات قبل إرسال التصريح أو تأكيد الأداء.</li>
+                    <li>احتفظ بنسخ من التصريحات والوصولات والشهادات.</li>
+                    <li>خرج من الحساب إذا كنت كتستعمل جهازاً مشتركاً.</li>
+                </ul>
+
+                <div class="simpl-warning">
+                    <strong>تنبيه أمني:</strong>
+                    Hassani Tools موقع معلوماتي مستقل، وما كيطلبش منك رقمك الضريبي أو كلمة المرور أو بيانات الأداء. أدخل هاد المعلومات فقط داخل المنصات الرسمية.
+                </div>
+
+                <h2 id="faq">14. الأسئلة الشائعة حول بوابة SIMPL</h2>
+
+                <div class="simpl-faq">
+
+                    <div class="simpl-faq-item">
+                        <h3>1. شنو هي بوابة SIMPL؟</h3>
+                        <p>
+                            هي مجموعة الخدمات الضريبية الإلكترونية التابعة للمديرية العامة للضرائب، وكتسمح للملزمين المعنيين بتقديم التصريحات وأداء الضرائب والاطلاع على بعض المعلومات.
+                        </p>
+                    </div>
+
+                    <div class="simpl-faq-item">
+                        <h3>2. واش SIMPL مخصص غير للشركات؟</h3>
+                        <p>
+                            لا. كاينة فضاءات للأفراد وأخرى للمهنيين والشركات، حسب نوع الضريبة والوضعية الضريبية.
+                        </p>
+                    </div>
+
+                    <div class="simpl-faq-item">
+                        <h3>3. شنو الفرق بين SIMPL-IR وSIMPL-IS؟</h3>
+                        <p>
+                            SIMPL-IR مرتبط بالضريبة على الدخل، وSIMPL-IS مرتبط بالضريبة على الشركات.
+                        </p>
+                    </div>
+
+                    <div class="simpl-faq-item">
+                        <h3>4. واش SIMPL-TVA مخصص للضريبة على القيمة المضافة؟</h3>
+                        <p>
+                            نعم، هو الفضاء المرتبط بالتصريحات والأداءات الإلكترونية الخاصة بالضريبة على القيمة المضافة بالنسبة للملزمين المعنيين.
+                        </p>
+                    </div>
+
+                    <div class="simpl-faq-item">
+                        <h3>5. كيفاش نحصل على حساب SIMPL؟</h3>
+                        <p>
+                            المسطرة كتختلف حسب نوع الملزم والخدمة. ابدأ من بوابة DGI واختار خدمة الانخراط المناسبة، أو تواصل مع المديرية الجهوية للضرائب لمعرفة الوثائق والإجراءات المطلوبة.
+                        </p>
+                    </div>
+
+                    <div class="simpl-faq-item">
+                        <h3>6. واش الأداء الضريبي ممكن يكون إلكترونياً؟</h3>
+                        <p>
+                            نعم، خدمات SIMPL كتتيح الأداء الإلكتروني بالنسبة للضرائب والعمليات المؤهلة، حسب الخدمة وطريقة الأداء المتاحة.
+                        </p>
+                    </div>
+
+                    <div class="simpl-faq-item">
+                        <h3>7. واش نقدر نشوف وضعيتي الضريبية عبر الإنترنت؟</h3>
+                        <p>
+                            خدمة SIMPL compte fiscal كتتيح للمنخرطين الاطلاع على معلومات الحساب والوضعية الضريبية حسب الخدمات المتاحة.
+                        </p>
+                    </div>
+
+                    <div class="simpl-faq-item">
+                        <h3>8. واش جميع الناس خاصهم يقدمو نفس التصريحات؟</h3>
+                        <p>
+                            لا. نوع التصريحات والآجال كيتحدد حسب طبيعة الدخل أو النشاط والنظام الضريبي والوضعية القانونية للملزم.
+                        </p>
+                    </div>
+
+                    <div class="simpl-faq-item">
+                        <h3>9. شنو ندير إذا نسيت كلمة المرور؟</h3>
+                        <p>
+                            استعمل وسيلة استرجاع الحساب المتاحة فصفحة الدخول، أو تواصل مع DGI عبر قنوات المساعدة الرسمية إذا ما قدرتيش تسترجع الولوج.
+                        </p>
+                    </div>
+
+                    <div class="simpl-faq-item">
+                        <h3>10. فين نلقى المساعدة إذا واجهت مشكل؟</h3>
+                        <p>
+                            حسب المعلومات المنشورة من طرف وزارة الاقتصاد والمالية، يمكن التواصل مع مركز المعلومات التابع للمديرية العامة للضرائب عبر الهاتف 05 37 27 37 27 أو عبر البريد SIMPL@tax.gov.ma.
+                        </p>
+                    </div>
+
+                </div>
+
+                <h2>الخلاصة</h2>
+
+                <div class="simpl-success">
+                    بوابة SIMPL كتسهل على الملزمين المعنيين تدبير عدد من الإجراءات الضريبية عن بُعد. باش تستعملها بشكل صحيح، حدد أولاً نوع الضريبة، واختار الفضاء المناسب، ثم راجع المعلومات قبل إرسال التصريح أو الأداء. احتفظ دائماً بوصولات العمليات، واعتمد على بوابة DGI للحصول على آخر التعليمات والآجال.
+                </div>
+
+                <section class="simpl-related" aria-label="مقالات مرتبطة">
+                    <h2>مقالات مرتبطة بالخدمات الإلكترونية</h2>
+
+                    <div class="simpl-related-links">
+                        <a href="eservice-01.html">بوابة إدارتي Idarati: البحث عن المساطر الإدارية</a>
+                        <a href="eservice-02.html">منصة Chikaya: تقديم الشكايات وتتبعها</a>
+                        <a href="eservice-04.html">مكتب الضبط الرقمي: إرسال الوثائق للإدارة</a>
+                        <a href="eservice-09.html">أداء غرامات مخالفات السير إلكترونياً</a>
+                        <a href="eservice-10.html">السجل التجاري عبر الإنترنت</a>
+                        <a href="eservice-12.html">أداء الضرائب والرسوم عبر الإنترنت</a>
+                        <a href="eservice-13.html">الضريبة السنوية على السيارات</a>
+                        <a href="eservices.html">الرجوع إلى دليل الخدمات الإلكترونية</a>
+                    </div>
+                </section>
+
+                <section class="simpl-related" aria-label="المصادر الرسمية">
+                    <h2>المصادر الرسمية والمراجع</h2>
+
+                    <ul>
+                        <li>
+                            <a href="https://www.tax.gov.ma/" target="_blank" rel="noopener noreferrer">
+                                المديرية العامة للضرائب DGI
+                            </a>
+                            — البوابة الرسمية والخدمات الإلكترونية SIMPL.
+                        </li>
+
+                        <li>
+                            <a href="https://www.finances.gov.ma/en/Pages/detail-actualite.aspx?fiche=3578" target="_blank" rel="noopener noreferrer">
+                                وزارة الاقتصاد والمالية: إعلان حول الشهادات الضريبية الإلكترونية
+                            </a>
+                            — معلومات حول طلب بعض الشهادات ووسائل الاتصال بالمساعدة.
+                        </li>
+
+                        <li>
+                            <a href="https://www.maroc.ma/fr/actualites/collecte-de-tva-mise-en-ligne-dun-teleservice-pour-les-fournisseurs-de-prestations-de-services" target="_blank" rel="noopener noreferrer">
+                                المنفذ الحكومي maroc.ma: منصة Taxation on Digital Services
+                            </a>
+                            — التصريح بالـ TVA للخدمات الرقمية عن بُعد.
+                        </li>
+                    </ul>
+
+                    <p>
+                        تم إعداد هذا الدليل بالاعتماد على المعلومات المنشورة لدى المديرية العامة للضرائب ووزارة الاقتصاد والمالية. قد تتغير الخدمات والواجهات والإجراءات والآجال، لذلك تحقق من التفاصيل النهائية عبر البوابة الرسمية قبل القيام بأي تصريح أو أداء.
+                    </p>
+                </section>
+
+                <div class="simpl-author">
+                    <strong>Hassani Tools</strong>
+                    <p>
+                        دليل معلوماتي مستقل لمساعدة القراء على فهم الخدمات الإلكترونية والإجراءات الإدارية والضريبية بالمغرب. الموقع ليس تابعاً للمديرية العامة للضرائب DGI. إذا لاحظت معلومة قديمة أو غير دقيقة، راسلنا عبر <a href="contact.html">صفحة الاتصال</a>.
+                    </p>
+                </div>
+
+                <div class="simpl-note">
+                    هذا المقال للتوجيه والمعلومات العامة فقط، ولا يمثل استشارة ضريبية أو قانونية. تحديد الالتزامات والآجال والمبالغ المستحقة كيتطلب الرجوع إلى النصوص القانونية والوضعية الخاصة بكل ملزم.
+                </div>
+
+            </article>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="simpl-footer">
+    <div class="simpl-wrap">
+        <p>© <span id="simpl-current-year">2026</span> Hassani Tools. جميع الحقوق محفوظة.</p>
+        <p>
+            <a href="index.html">الرئيسية</a> |
+            <a href="eservices.html">الخدمات الإلكترونية</a> |
+            <a href="taxes.html">الضرائب</a> |
+            <a href="about.html">من نحن</a> |
+            <a href="contact.html">اتصل بنا</a> |
+            <a href="privacy.html">سياسة الخصوصية</a>
+        </p>
+    </div>
+</footer>
+
+<script>
+    const simplYear = document.getElementById("simpl-current-year");
+    if (simplYear) {
+        simplYear.textContent = new Date().getFullYear();
+    }
+</script>
+
+</body>
+</html>
