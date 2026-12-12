@@ -1072,3 +1072,19 @@ header .navbar .logo img {
     max-height: 60px;
     object-fit: contain;
 }
+.orientation-body > img {
+    display: block;
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+.fine-body > img {
+    display: block;
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 20px 0;
+}
