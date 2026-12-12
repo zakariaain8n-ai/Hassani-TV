@@ -1,0 +1,1190 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>الخدمات الإلكترونية بالمغرب | دليل المغرب</title>
+    <meta name="description" content="اكتشف الأدلة العملية للخدمات الإلكترونية بالمغرب: المنصات الحكومية، الخدمات الإدارية، الضرائب، القضاء، الدراسة والمقاولات.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#69250D">
+
+    <link rel="canonical" href="https://hassani-tv.site/electronic-services.html">
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --es-primary: #69250D;
+            --es-primary-dark: #471807;
+            --es-accent: #B8794D;
+            --es-bg: #FAF8F5;
+            --es-card: #FFFFFF;
+            --es-text: #30251F;
+            --es-muted: #82766E;
+            --es-border: #EDE5DE;
+            --es-soft: #F5EDE6;
+            --es-shadow: 0 10px 35px rgba(65, 35, 18, .055);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: var(--es-bg);
+            color: var(--es-text);
+            font-family: "Tajawal", Tahoma, Arial, sans-serif;
+        }
+
+        a {
+            color: inherit;
+        }
+
+        .es-page {
+            overflow: hidden;
+            min-height: 70vh;
+        }
+
+        .es-container {
+            width: min(1160px, calc(100% - 36px));
+            margin-inline: auto;
+        }
+
+        /* Hero */
+
+        .es-hero {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            padding: 66px 0 60px;
+            background:
+                radial-gradient(circle at 8% 15%, rgba(255,255,255,.10), transparent 25%),
+                linear-gradient(125deg, #4C1B09 0%, #69250D 55%, #8B4728 100%);
+            color: #fff;
+        }
+
+        .es-hero::before,
+        .es-hero::after {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            border: 1px solid rgba(255,255,255,.12);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .es-hero::before {
+            width: 390px;
+            height: 390px;
+            top: -235px;
+            left: -100px;
+        }
+
+        .es-hero::after {
+            width: 270px;
+            height: 270px;
+            bottom: -190px;
+            right: 7%;
+        }
+
+        .es-hero-inner {
+            position: relative;
+            max-width: 850px;
+        }
+
+        .es-breadcrumb {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            margin-bottom: 25px;
+            color: rgba(255,255,255,.72);
+            font-size: 14px;
+        }
+
+        .es-breadcrumb a {
+            text-decoration: none;
+            transition: color .2s ease;
+        }
+
+        .es-breadcrumb a:hover {
+            color: #fff;
+        }
+
+        .es-breadcrumb span {
+            color: rgba(255,255,255,.45);
+        }
+
+        .es-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            padding: 8px 15px;
+            margin-bottom: 18px;
+            border: 1px solid rgba(255,255,255,.2);
+            border-radius: 30px;
+            background: rgba(255,255,255,.09);
+            color: #F6E8DC;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .es-eyebrow-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #E4B58E;
+            box-shadow: 0 0 0 4px rgba(228,181,142,.14);
+        }
+
+        .es-hero h1 {
+            margin: 0 0 15px;
+            color: #fff;
+            font-size: clamp(31px, 5vw, 46px);
+            font-weight: 800;
+            line-height: 1.5;
+        }
+
+        .es-hero-description {
+            max-width: 690px;
+            margin: 0;
+            color: rgba(255,255,255,.83);
+            font-size: 17px;
+            line-height: 2;
+        }
+
+        .es-hero-bottom {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 13px;
+            margin-top: 28px;
+        }
+
+        .es-hero-stat {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            padding: 10px 15px;
+            border: 1px solid rgba(255,255,255,.17);
+            border-radius: 9px;
+            background: rgba(255,255,255,.08);
+            color: #fff;
+            font-size: 14px;
+        }
+
+        .es-hero-stat strong {
+            color: #F4C69E;
+            font-size: 17px;
+        }
+
+        /* Main content */
+
+        .es-main {
+            padding: 55px 0 75px;
+        }
+
+        .es-section-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+
+        .es-section-title {
+            margin: 0 0 7px;
+            color: var(--es-text);
+            font-size: 27px;
+            font-weight: 800;
+        }
+
+        .es-section-description {
+            margin: 0;
+            color: var(--es-muted);
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .es-count {
+            flex-shrink: 0;
+            padding: 9px 15px;
+            border: 1px solid var(--es-border);
+            border-radius: 30px;
+            background: #fff;
+            color: var(--es-primary);
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        /* Search */
+
+        .es-search-wrap {
+            position: relative;
+            margin-bottom: 34px;
+        }
+
+        .es-search-icon {
+            position: absolute;
+            top: 50%;
+            right: 19px;
+            width: 19px;
+            height: 19px;
+            transform: translateY(-50%);
+            color: #927F72;
+            pointer-events: none;
+        }
+
+        .es-search {
+            display: block;
+            width: 100%;
+            min-height: 57px;
+            padding: 14px 52px 14px 18px;
+            border: 1px solid var(--es-border);
+            border-radius: 12px;
+            outline: none;
+            background: #fff;
+            color: var(--es-text);
+            font-family: inherit;
+            font-size: 15px;
+            transition: border-color .2s, box-shadow .2s;
+        }
+
+        .es-search::placeholder {
+            color: #A3978E;
+        }
+
+        .es-search:focus {
+            border-color: var(--es-accent);
+            box-shadow: 0 0 0 4px rgba(184,121,77,.11);
+        }
+
+        /* Category labels */
+
+        .es-category {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 43px 0 20px;
+        }
+
+        .es-category:first-of-type {
+            margin-top: 0;
+        }
+
+        .es-category-number {
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: var(--es-soft);
+            color: var(--es-primary);
+            font-size: 14px;
+            font-weight: 800;
+        }
+
+        .es-category h3 {
+            margin: 0;
+            color: var(--es-primary);
+            font-size: 20px;
+            font-weight: 800;
+        }
+
+        .es-category-line {
+            flex: 1;
+            height: 1px;
+            background: var(--es-border);
+        }
+
+        /* Cards */
+
+        .es-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 23px;
+        }
+
+        .es-card {
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+            overflow: hidden;
+            border: 1px solid var(--es-border);
+            border-radius: 15px;
+            background: var(--es-card);
+            box-shadow: 0 3px 13px rgba(65,35,18,.025);
+            transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+        }
+
+        .es-card:hover {
+            transform: translateY(-5px);
+            border-color: #DDC4B1;
+            box-shadow: var(--es-shadow);
+        }
+
+        .es-card-image {
+            position: relative;
+            height: 190px;
+            overflow: hidden;
+            background: #EDE5DE;
+        }
+
+        .es-card-image img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .5s ease;
+        }
+
+        .es-card:hover .es-card-image img {
+            transform: scale(1.045);
+        }
+
+        .es-card-number {
+            position: absolute;
+            top: 13px;
+            right: 13px;
+            display: grid;
+            place-items: center;
+            min-width: 36px;
+            height: 34px;
+            padding: 0 9px;
+            border: 1px solid rgba(255,255,255,.55);
+            border-radius: 8px;
+            background: rgba(65,29,13,.83);
+            color: #fff;
+            font-size: 12px;
+            font-weight: 800;
+            backdrop-filter: blur(5px);
+        }
+
+        .es-card-content {
+            display: flex;
+            flex: 1;
+            flex-direction: column;
+            padding: 19px 19px 17px;
+        }
+
+        .es-card-label {
+            display: inline-block;
+            align-self: flex-start;
+            margin-bottom: 10px;
+            color: #A16A45;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .es-card h4 {
+            margin: 0 0 17px;
+            color: var(--es-text);
+            font-size: 18px;
+            font-weight: 800;
+            line-height: 1.75;
+        }
+
+        .es-card-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            width: 100%;
+            margin-top: auto;
+            padding-top: 13px;
+            border: 0;
+            border-top: 1px solid #F0EAE5;
+            background: transparent;
+            color: var(--es-primary);
+            font-family: inherit;
+            font-size: 14px;
+            font-weight: 800;
+            text-decoration: none;
+            transition: color .2s ease;
+        }
+
+        .es-card-link span:last-child {
+            display: grid;
+            place-items: center;
+            width: 29px;
+            height: 29px;
+            border-radius: 8px;
+            background: var(--es-soft);
+            font-size: 17px;
+            transition: transform .2s ease, background .2s ease;
+        }
+
+        .es-card:hover .es-card-link {
+            color: #A65D30;
+        }
+
+        .es-card:hover .es-card-link span:last-child {
+            transform: translateX(-3px);
+            background: #EEDDD0;
+        }
+
+        .es-card[hidden],
+        .es-category[hidden] {
+            display: none !important;
+        }
+
+        .es-empty {
+            display: none;
+            padding: 35px 20px;
+            border: 1px dashed #DCCBBE;
+            border-radius: 13px;
+            background: #fff;
+            color: var(--es-muted);
+            text-align: center;
+            line-height: 1.9;
+        }
+
+        .es-empty.is-visible {
+            display: block;
+        }
+
+        /* Helpful note */
+
+        .es-note {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-top: 50px;
+            padding: 23px;
+            border: 1px solid #E9D9CC;
+            border-radius: 13px;
+            background: #F7F0E9;
+        }
+
+        .es-note-icon {
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+            width: 39px;
+            height: 39px;
+            border-radius: 10px;
+            background: #EAD8C9;
+            color: var(--es-primary);
+            font-size: 19px;
+            font-weight: 800;
+        }
+
+        .es-note h3 {
+            margin: 0 0 6px;
+            color: var(--es-primary);
+            font-size: 16px;
+            font-weight: 800;
+        }
+
+        .es-note p {
+            margin: 0;
+            color: #76665B;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        /* Responsive */
+
+        @media (max-width: 950px) {
+            .es-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 18px;
+            }
+
+            .es-hero {
+                padding: 55px 0 50px;
+            }
+        }
+
+        @media (max-width: 580px) {
+            .es-container {
+                width: min(100% - 28px, 440px);
+            }
+
+            .es-hero {
+                padding: 38px 0 40px;
+            }
+
+            .es-breadcrumb {
+                margin-bottom: 19px;
+                font-size: 12px;
+            }
+
+            .es-hero h1 {
+                font-size: 30px;
+                line-height: 1.55;
+            }
+
+            .es-hero-description {
+                font-size: 15px;
+                line-height: 1.9;
+            }
+
+            .es-hero-bottom {
+                gap: 9px;
+                margin-top: 22px;
+            }
+
+            .es-hero-stat {
+                padding: 8px 11px;
+                font-size: 12px;
+            }
+
+            .es-main {
+                padding: 37px 0 50px;
+            }
+
+            .es-section-heading {
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 12px;
+                margin-bottom: 20px;
+            }
+
+            .es-section-title {
+                font-size: 23px;
+            }
+
+            .es-section-description {
+                font-size: 14px;
+            }
+
+            .es-search-wrap {
+                margin-bottom: 27px;
+            }
+
+            .es-search {
+                min-height: 53px;
+                font-size: 14px;
+            }
+
+            .es-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .es-card {
+                display: grid;
+                grid-template-columns: 112px minmax(0, 1fr);
+                min-height: 145px;
+                border-radius: 12px;
+            }
+
+            .es-card-image {
+                height: 100%;
+                min-height: 145px;
+            }
+
+            .es-card-number {
+                top: 9px;
+                right: 8px;
+                min-width: 30px;
+                height: 28px;
+                font-size: 11px;
+            }
+
+            .es-card-content {
+                padding: 13px 13px 11px;
+            }
+
+            .es-card-label {
+                margin-bottom: 5px;
+                font-size: 11px;
+            }
+
+            .es-card h4 {
+                margin-bottom: 10px;
+                font-size: 15px;
+                line-height: 1.65;
+            }
+
+            .es-card-link {
+                padding-top: 9px;
+                font-size: 12px;
+            }
+
+            .es-card-link span:last-child {
+                width: 25px;
+                height: 25px;
+            }
+
+            .es-category {
+                gap: 9px;
+                margin: 33px 0 16px;
+            }
+
+            .es-category h3 {
+                font-size: 17px;
+            }
+
+            .es-category-number {
+                width: 33px;
+                height: 33px;
+            }
+
+            .es-note {
+                margin-top: 35px;
+                padding: 17px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                transition-duration: .01ms !important;
+                animation-duration: .01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+        <a href="index.html" class="logo" aria-label="الصفحة الرئيسية">
+            <img src="images/logo.png" alt="دليل المغرب" loading="eager">
+        </a>
+
+        <nav class="nav-links" aria-label="القائمة الرئيسية">
+            <a href="index.html">الرئيسية</a>
+            <a href="index.html#articles">المقالات</a>
+            <a href="about.html">من نحن</a>
+            <a href="contact.html">اتصل بنا</a>
+        </nav>
+
+        <button class="menu-button" type="button" aria-label="فتح القائمة" aria-expanded="false">
+            ☰
+        </button>
+    </div>
+</header>
+
+<main class="es-page">
+
+    <section class="es-hero">
+        <div class="es-container">
+            <div class="es-hero-inner">
+
+                <nav class="es-breadcrumb" aria-label="مسار الصفحة">
+                    <a href="index.html">الرئيسية</a>
+                    <span>←</span>
+                    <span>الخدمات الإلكترونية</span>
+                </nav>
+
+                <div class="es-eyebrow">
+                    <span class="es-eyebrow-dot"></span>
+                    دليلك للخدمات الرقمية بالمغرب
+                </div>
+
+                <h1>الخدمات الإلكترونية بالمغرب</h1>
+
+                <p class="es-hero-description">
+                    اكتشف كيفاش تستعمل المنصات والخدمات الإلكترونية الرسمية،
+                    وتنجز مجموعة من الإجراءات الإدارية والقضائية والمالية
+                    والدراسية بسهولة، مع أدلة عملية خطوة بخطوة.
+                </p>
+
+                <div class="es-hero-bottom">
+                    <div class="es-hero-stat">
+                        <strong>20</strong>
+                        دليلاً عملياً
+                    </div>
+
+                    <div class="es-hero-stat">
+                        <strong>04</strong>
+                        مجالات رئيسية
+                    </div>
+
+                    <div class="es-hero-stat">
+                        <strong>01</strong>
+                        هدف: تسهيل الإجراءات
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="es-main">
+        <div class="es-container">
+
+            <div class="es-section-heading">
+                <div>
+                    <h2 class="es-section-title">جميع الأدلة الإلكترونية</h2>
+                    <p class="es-section-description">
+                        اختار الموضوع اللي كتقلب عليه، أو استعمل البحث للوصول إليه بسرعة.
+                    </p>
+                </div>
+
+                <span class="es-count" id="es-count">20 مقالاً</span>
+            </div>
+
+            <div class="es-search-wrap">
+                <svg class="es-search-icon" viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <path d="m16 16 4 4"></path>
+                </svg>
+
+                <input
+                    class="es-search"
+                    id="es-search"
+                    type="search"
+                    placeholder="قلب على خدمة إلكترونية..."
+                    aria-label="البحث عن مقال"
+                    autocomplete="off">
+            </div>
+
+            <!-- المجال الأول -->
+            <div class="es-category" data-category-heading>
+                <span class="es-category-number">01</span>
+                <h3>الخدمات الإدارية والشخصية</h3>
+                <span class="es-category-line"></span>
+            </div>
+
+            <div class="es-grid">
+
+                <article class="es-card" data-search="إدارتي idarati المساطر الإدارية الوثائق الإدارة">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=85"
+                             alt="شخص يراجع وثائق إدارية" loading="lazy">
+                        <span class="es-card-number">01</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">الخدمات الإدارية</span>
+                        <h4>بوابة إدارتي Idarati: كيفاش تلقى المسطرة الإدارية والوثائق المطلوبة؟</h4>
+                        <a class="es-card-link" href="eservice-01.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="es-card" data-search="شكاية chikaya الإدارة الشكايات تتبع الطلب">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=85"
+                             alt="تقديم طلب أو شكاية مكتوبة" loading="lazy">
+                        <span class="es-card-number">02</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">الشكايات الإدارية</span>
+                        <h4>منصة Chikaya: كيفاش تقدم شكاية للإدارة وتتبع الجواب؟</h4>
+                        <a class="es-card-link" href="eservice-02.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="es-card" data-search="الهوية الرقمية التعريف الإلكتروني الهاتف">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1556656793-08538906a9f8?auto=format&fit=crop&w=900&q=85"
+                             alt="هاتف ذكي يستعمل في الخدمات الرقمية" loading="lazy">
+                        <span class="es-card-number">03</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">الهوية الرقمية</span>
+                        <h4>الهوية الرقمية بالمغرب: كيفاش تفعلها وتستعملها إلكترونياً؟</h4>
+                        <a class="es-card-link" href="eservice-03.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="es-card" data-search="مكتب الضبط الرقمي المراسلات الطلبات الإدارة">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85"
+                             alt="مكتب عمل وإدارة" loading="lazy">
+                        <span class="es-card-number">04</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">المراسلات الرقمية</span>
+                        <h4>مكتب الضبط الرقمي: كيفاش ترسل طلب أو وثيقة للإدارة عن بُعد؟</h4>
+                        <a class="es-card-link" href="eservice-04.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="es-card" data-search="تصحيح الإمضاء المصادقة الوثائق إلكترونياً">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=900&q=85"
+                             alt="وثائق وأوراق إدارية" loading="lazy">
+                        <span class="es-card-number">05</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">الوثائق والإجراءات</span>
+                        <h4>تصحيح الإمضاء والمصادقة على الوثائق إلكترونياً: شنو المتاح؟</h4>
+                        <a class="es-card-link" href="eservice-05.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- المجال الثاني -->
+            <div class="es-category" data-category-heading>
+                <span class="es-category-number">02</span>
+                <h3>القضاء والوثائق القانونية</h3>
+                <span class="es-category-line"></span>
+            </div>
+
+            <div class="es-grid">
+
+                <article class="es-card" data-search="السجل العدلي البطاقة رقم 3 السوابق العدلية">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=85"
+                             alt="كتاب قانوني وميزان العدالة" loading="lazy">
+                        <span class="es-card-number">06</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">السجل العدلي</span>
+                        <h4>السجل العدلي عبر الإنترنت: كيفاش تطلب البطاقة رقم 3 وتتبع الطلب؟</h4>
+                        <a class="es-card-link" href="eservice-06.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="es-card" data-search="تتبع ملفات المحاكم القضية المحكمة">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=900&q=85"
+                             alt="قاعة محكمة" loading="lazy">
+                        <span class="es-card-number">07</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">تتبع القضايا</span>
+                        <h4>تتبع ملفات المحاكم إلكترونياً: كيفاش تعرف مستجدات القضية؟</h4>
+                        <a class="es-card-link" href="eservice-07.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="es-card" data-search="جدول جلسات المحاكم تاريخ الجلسة المحكمة">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1589391886645-d51941baf7fb?auto=format&fit=crop&w=900&q=85"
+                             alt="مبنى قضائي" loading="lazy">
+                        <span class="es-card-number">08</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">جلسات المحاكم</span>
+                        <h4>جدول جلسات المحاكم بالمغرب: كيفاش تعرف تاريخ الجلسة؟</h4>
+                        <a class="es-card-link" href="eservice-08.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="es-card" data-search="غرامات مخالفات السير أداء الغرامات">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40a?auto=format&fit=crop&w=900&q=85"
+                             alt="قيادة سيارة على الطريق" loading="lazy">
+                        <span class="es-card-number">09</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">مخالفات السير</span>
+                        <h4>أداء غرامات مخالفات السير إلكترونياً: طريقة الأداء والتحقق؟</h4>
+                        <a class="es-card-link" href="eservice-09.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="es-card" data-search="السجل التجاري مستخرج السجل التجاري المقاولات">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=85"
+                             alt="وثائق خاصة بالمقاولات والأعمال" loading="lazy">
+                        <span class="es-card-number">10</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">السجل التجاري</span>
+                        <h4>السجل التجاري عبر الإنترنت: كيفاش تطلب مستخرج السجل التجاري؟</h4>
+                        <a class="es-card-link" href="eservice-10.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- المجال الثالث -->
+            <div class="es-category" data-category-heading>
+                <span class="es-category-number">03</span>
+                <h3>الضرائب والأداء والخدمات المالية</h3>
+                <span class="es-category-line"></span>
+            </div>
+
+            <div class="es-grid">
+
+                <article class="es-card" data-search="SIMPL الضرائب التصريحات الضريبية">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=85"
+                             alt="حسابات وملفات مالية" loading="lazy">
+                        <span class="es-card-number">11</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">الخدمات الضريبية</span>
+                        <h4>بوابة SIMPL للضرائب: كيفاش تستعمل الخدمات والتصريحات الضريبية؟</h4>
+                        <a class="es-card-link" href="eservice-11.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="es-card" data-search="أداء الضرائب الرسوم الخزينة العامة">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=85"
+                             alt="أداء إلكتروني بواسطة البطاقة" loading="lazy">
+                        <span class="es-card-number">12</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">الأداء الإلكتروني</span>
+                        <h4>أداء الضرائب والرسوم عبر الإنترنت: خدمات الخزينة العامة</h4>
+                        <a class="es-card-link" href="eservice-12.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="es-card" data-search="الضريبة السنوية السيارات vignette أداء الضريبة">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=85"
+                             alt="سيارة على الطريق" loading="lazy">
+                        <span class="es-card-number">13</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">ضريبة السيارات</span>
+                        <h4>الضريبة السنوية على السيارات: كيفاش تتحقق من الأداء؟</h4>
+                        <a class="es-card-link" href="eservice-13.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="es-card" data-search="السجل الوطني للسكان RNP التسجيل المعطيات">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85"
+                             alt="استخدام الحاسوب في خدمة رقمية" loading="lazy">
+                        <span class="es-card-number">14</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">الخدمات الاجتماعية</span>
+                        <h4>السجل الوطني للسكان RNP: كيفاش تسجل وتدبر معطياتك؟</h4>
+                        <a class="es-card-link" href="eservice-14.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- المجال الرابع -->
+            <div class="es-category" data-category-heading>
+                <span class="es-category-number">04</span>
+                <h3>خدمات الدراسة والسفر والمقاولات</h3>
+                <span class="es-category-line"></span>
+            </div>
+
+            <div class="es-grid">
+
+                <article class="es-card" data-search="مسار Massar النقط النتائج التلميذ">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85"
+                             alt="تلاميذ داخل فصل دراسي" loading="lazy">
+                        <span class="es-card-number">15</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">الخدمات التعليمية</span>
+                        <h4>منصة مسار Massar: كيفاش تطلع النقط والنتائج؟</h4>
+                        <a class="es-card-link" href="eservice-15.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="es-card" data-search="التوجيه الجامعي التسجيل الجامعة الطلبات">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=85"
+                             alt="طلاب في الحرم الجامعي" loading="lazy">
+                        <span class="es-card-number">16</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">التعليم العالي</span>
+                        <h4>التوجيه والتسجيل الجامعي: كيفاش تدبر طلباتك إلكترونياً؟</h4>
+                        <a class="es-card-link" href="eservice-16.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="es-card" data-search="الخدمات القنصلية موعد القنصلية المغاربة الخارج">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85"
+                             alt="استعمال الخدمات الإلكترونية" loading="lazy">
+                        <span class="es-card-number">17</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">الخدمات القنصلية</span>
+                        <h4>الخدمات القنصلية الإلكترونية: كيفاش تطلب موعداً أو خدمة عن بُعد؟</h4>
+                        <a class="es-card-link" href="eservice-17.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="es-card" data-search="Emploi Public مباريات الوظيفة العمومية الترشيح">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85"
+                             alt="فريق عمل داخل مكتب" loading="lazy">
+                        <span class="es-card-number">18</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">الوظيفة العمومية</span>
+                        <h4>بوابة Emploi Public: كيفاش تقلب على المباريات وتترشح؟</h4>
+                        <a class="es-card-link" href="eservice-18.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="es-card" data-search="DirectEntreprise إنشاء مقاولة إلكترونياً">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=85"
+                             alt="مكتب شركة حديث" loading="lazy">
+                        <span class="es-card-number">19</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">إنشاء المقاولات</span>
+                        <h4>إنشاء مقاولة إلكترونياً بالمغرب: كيفاش تستعمل DirectEntreprise؟</h4>
+                        <a class="es-card-link" href="eservice-19.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="es-card" data-search="OMPIC الاسم التجاري معلومات المقاولات">
+                    <div class="es-card-image">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=85"
+                             alt="ملفات ووثائق خاصة بالشركات" loading="lazy">
+                        <span class="es-card-number">20</span>
+                    </div>
+                    <div class="es-card-content">
+                        <span class="es-card-label">المعلومات التجارية</span>
+                        <h4>خدمات OMPIC عبر الإنترنت: البحث عن اسم تجاري ومعلومات المقاولات</h4>
+                        <a class="es-card-link" href="eservice-20.html">
+                            <span>اقرأ الدليل</span><span>←</span>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="es-empty" id="es-empty" role="status" aria-live="polite">
+                ما لقيناش مقال بهاد الكلمات. جرب كلمات بحث أخرى.
+            </div>
+
+            <aside class="es-note">
+                <div class="es-note-icon" aria-hidden="true">i</div>
+                <div>
+                    <h3>قبل استعمال أي خدمة إلكترونية</h3>
+                    <p>
+                        تأكد دائماً من أنك كتستعمل الموقع الرسمي للخدمة،
+                        وراجع الشروط والوثائق والرسوم المنشورة من الجهة المختصة.
+                        بعض الإجراءات كتحتاج إتمام مرحلة إضافية بالحضور الشخصي.
+                    </p>
+                </div>
+            </aside>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container">
+        <p>© <span id="current-year">2026</span> دليل المغرب — جميع الحقوق محفوظة.</p>
+
+        <div class="footer-links">
+            <a href="about.html">من نحن</a>
+            <a href="contact.html">اتصل بنا</a>
+            <a href="privacy-policy.html">سياسة الخصوصية</a>
+            <a href="terms.html">شروط الاستخدام</a>
+        </div>
+    </div>
+</footer>
+
+<script src="js/app.js"></script>
+
+<script>
+    // السنة الحالية
+    const yearElement = document.getElementById("current-year");
+    if (yearElement) {
+        yearElement.textContent = new Date().getFullYear();
+    }
+
+    // البحث المباشر داخل المقالات
+    const searchInput = document.getElementById("es-search");
+    const cards = Array.from(document.querySelectorAll(".es-card"));
+    const categoryHeadings = document.querySelectorAll("[data-category-heading]");
+    const countElement = document.getElementById("es-count");
+    const emptyMessage = document.getElementById("es-empty");
+
+    function filterArticles() {
+        const query = searchInput.value.trim().toLocaleLowerCase("ar");
+        let visibleCount = 0;
+
+        cards.forEach(card => {
+            const searchableText = (
+                card.innerText + " " + (card.dataset.search || "")
+            ).toLocaleLowerCase("ar");
+
+            const matches = searchableText.includes(query);
+
+            card.hidden = !matches;
+
+            if (matches) {
+                visibleCount++;
+            }
+        });
+
+        // إخفاء عنوان المجال إذا لم تبق أي بطاقة ظاهرة تحته
+        categoryHeadings.forEach(heading => {
+            let nextElement = heading.nextElementSibling;
+            let hasVisibleCard = false;
+
+            while (nextElement && !nextElement.matches("[data-category-heading]")) {
+                if (nextElement.classList.contains("es-grid")) {
+                    const visibleCards = nextElement.querySelectorAll(".es-card:not([hidden])");
+                    if (visibleCards.length > 0) {
+                        hasVisibleCard = true;
+                    }
+                }
+
+                nextElement = nextElement.nextElementSibling;
+            }
+
+            heading.hidden = !hasVisibleCard;
+        });
+
+        countElement.textContent = visibleCount + " مقالاً";
+        emptyMessage.classList.toggle("is-visible", visibleCount === 0);
+    }
+
+    searchInput.addEventListener("input", filterArticles);
+</script>
+
+</body>
+</html>
+```
