@@ -1,30 +1,148 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url><loc>https://hassani-tv.site/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
-    <url><loc>https://hassani-tv.site/cod-calculator.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-    <url><loc>https://hassani-tv.site/roas-calculator.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-    <url><loc>https://hassani-tv.site/return-rate-calculator.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-    <url><loc>https://hassani-tv.site/pricing-calculator.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-    <url><loc>https://hassani-tv.site/breakeven-calculator.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-    <url><loc>https://hassani-tv.site/product-search.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-    <url><loc>https://hassani-tv.site/blog.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-    <url><loc>https://hassani-tv.site/blog-start-ecom-morocco.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://hassani-tv.site/blog-cod-profit-step-by-step.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://hassani-tv.site/blog-common-ecom-mistakes-morocco.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://hassani-tv.site/blog-roas-facebook-tiktok-explained.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://hassani-tv.site/blog-acceptable-return-rates-cod.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://hassani-tv.site/blog-pricing-strategy-ecom-morocco.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://hassani-tv.site/blog-breakeven-point-explained.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://hassani-tv.site/blog-gross-vs-net-profit-ecom.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://hassani-tv.site/blog-reduce-shipping-packaging-costs.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://hassani-tv.site/blog-how-to-find-winning-product-morocco.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://hassani-tv.site/blog-best-shipping-companies.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://hassani-tv.site/blog-cod-vs-prepaid.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://hassani-tv.site/blog-reduce-retour-morocco.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://hassani-tv.site/blog-product-sourcing-casa.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://hassani-tv.site/blog-facebook-tiktok-ads-morocco.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://hassani-tv.site/about.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-    <url><loc>https://hassani-tv.site/contact.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-    <url><loc>https://hassani-tv.site/privacy.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-    <url><loc>https://hassani-tv.site/terms.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+
+    <!-- الصفحة الرئيسية -->
+    <url>
+        <loc>https://hassani-tv.site/</loc>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+    </url>
+
+    <!-- الصفحات الأساسية -->
+    <url><loc>https://hassani-tv.site/privacy.html</loc><priority>0.5</priority></url>
+    <url><loc>https://hassani-tv.site/about.html</loc><priority>0.5</priority></url>
+    <url><loc>https://hassani-tv.site/contact.html</loc><priority>0.5</priority></url>
+    <url><loc>https://hassani-tv.site/terms.html</loc><priority>0.5</priority></url>
+
+    <!-- الوثائق الإدارية -->
+    <url><loc>https://hassani-tv.site/documents.html</loc><priority>0.9</priority></url>
+    <url><loc>https://hassani-tv.site/article-tashih-imdaa.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-copie-conforme.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-certificat-vie.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-certificat-residence.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-acte-naissance.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-certificat-celibat.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-livret-famille.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-enregistrement-naissance.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-certificat-nationalite.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-changement-nom.html</loc><priority>0.8</priority></url>
+
+    <!-- الحالة المدنية -->
+    <url><loc>https://hassani-tv.site/civil-status.html</loc><priority>0.9</priority></url>
+    <url><loc>https://hassani-tv.site/article-copie-integrale-acte-naissance.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-difference-copie-integrale-moshtasara.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-acte-naissance-watiqa.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-correction-acte-naissance.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-naissance-hors-delai.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-enregistrement-mariage.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-enregistrement-divorce.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-certificat-deces.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-enregistrement-deces.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-perte-livret-famille.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-correction-nom-latin.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-certificat-parente.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-certificat-non-mariage-non-divorce.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-ajout-mariage-divorce-acte-naissance.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/article-correction-donnees-etat-civil.html</loc><priority>0.8</priority></url>
+
+    <!-- CNSS -->
+    <url><loc>https://hassani-tv.site/cnss.html</loc><priority>0.9</priority></url>
+    <url><loc>https://hassani-tv.site/cnss-01.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/cnss-02.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/cnss-03.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/cnss-04.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/cnss-05.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/cnss-06.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/cnss-07.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/cnss-08.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/cnss-09.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/cnss-10.html</loc><priority>0.8</priority></url>
+
+    <!-- الضرائب -->
+    <url><loc>https://hassani-tv.site/taxes.html</loc><priority>0.9</priority></url>
+    <url><loc>https://hassani-tv.site/tax-01.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/tax-02.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/tax-03.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/tax-04.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/tax-05.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/tax-06.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/tax-07.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/tax-08.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/tax-09.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/tax-10.html</loc><priority>0.8</priority></url>
+
+    <!-- إنشاء المقاولات -->
+    <url><loc>https://hassani-tv.site/business.html</loc><priority>0.9</priority></url>
+    <url><loc>https://hassani-tv.site/business-01.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/business-02.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/business-03.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/business-04.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/business-05.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/business-06.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/business-07.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/business-08.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/business-09.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/business-10.html</loc><priority>0.8</priority></url>
+
+    <!-- السفر -->
+    <url><loc>https://hassani-tv.site/travel.html</loc><priority>0.9</priority></url>
+    <url><loc>https://hassani-tv.site/travel-01.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/travel-02.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/travel-03.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/travel-04.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/travel-05.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/travel-06.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/travel-07.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/travel-08.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/travel-09.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/travel-10.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/travel-11.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/travel-12.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/travel-13.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/travel-14.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/travel-15.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/travel-16.html</loc><priority>0.8</priority></url>
+
+    <!-- العمل والدراسة -->
+    <url><loc>https://hassani-tv.site/work_study.html</loc><priority>0.9</priority></url>
+    <url><loc>https://hassani-tv.site/work-01.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/work-02.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/work-03.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/work-04.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/work-05.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/work-06.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/work-07.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/work-08.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/work-09.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/work-10.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/work-11.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/work-12.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/work-13.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/work-14.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/work-15.html</loc><priority>0.8</priority></url>
+
+    <!-- الخدمات الإلكترونية -->
+    <url><loc>https://hassani-tv.site/electronic-services.html</loc><priority>0.9</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-01.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-02.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-03.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-04.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-05.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-06.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-07.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-08.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-09.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-10.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-11.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-12.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-13.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-14.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-15.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-16.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-17.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-18.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-19.html</loc><priority>0.8</priority></url>
+    <url><loc>https://hassani-tv.site/eservice-20.html</loc><priority>0.8</priority></url>
+
 </urlset>
