@@ -315,6 +315,8 @@
         }
 
         .es-card {
+            color: inherit;
+            text-decoration: none;
             display: flex;
             flex-direction: column;
             min-width: 0;
@@ -324,6 +326,11 @@
             background: var(--es-card);
             box-shadow: 0 3px 13px rgba(65,35,18,.025);
             transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+        }
+
+        .es-card:focus-visible {
+            outline: 3px solid var(--es-accent);
+            outline-offset: 4px;
         }
 
         .es-card:hover {
@@ -755,7 +762,7 @@
 
             <div class="es-grid">
 
-                <article class="es-card" data-search="إدارتي idarati المساطر الإدارية الوثائق الإدارة">
+                <a class="es-card" href="eservice-01.html" data-search="إدارتي idarati المساطر الإدارية الوثائق الإدارة" aria-label="بوابة إدارتي Idarati: كيفاش تلقى المسطرة الإدارية والوثائق المطلوبة؟">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=85"
                              alt="شخص يراجع وثائق إدارية" loading="lazy">
@@ -764,13 +771,13 @@
                     <div class="es-card-content">
                         <span class="es-card-label">الخدمات الإدارية</span>
                         <h4>بوابة إدارتي Idarati: كيفاش تلقى المسطرة الإدارية والوثائق المطلوبة؟</h4>
-                        <a class="es-card-link" href="eservice-01.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
-                <article class="es-card" data-search="شكاية chikaya الإدارة الشكايات تتبع الطلب">
+                <a class="es-card" href="eservice-02.html" data-search="شكاية chikaya الإدارة الشكايات تتبع الطلب" aria-label="منصة Chikaya: كيفاش تقدم شكاية للإدارة وتتبع الجواب؟">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=85"
                              alt="تقديم طلب أو شكاية مكتوبة" loading="lazy">
@@ -779,13 +786,13 @@
                     <div class="es-card-content">
                         <span class="es-card-label">الشكايات الإدارية</span>
                         <h4>منصة Chikaya: كيفاش تقدم شكاية للإدارة وتتبع الجواب؟</h4>
-                        <a class="es-card-link" href="eservice-02.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
-                <article class="es-card" data-search="الهوية الرقمية التعريف الإلكتروني الهاتف">
+                <a class="es-card" href="eservice-03.html" data-search="الهوية الرقمية التعريف الإلكتروني الهاتف" aria-label="الهوية الرقمية بالمغرب: كيفاش تفعلها وتستعملها إلكترونياً؟">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1556656793-08538906a9f8?auto=format&fit=crop&w=900&q=85"
                              alt="هاتف ذكي يستعمل في الخدمات الرقمية" loading="lazy">
@@ -794,13 +801,13 @@
                     <div class="es-card-content">
                         <span class="es-card-label">الهوية الرقمية</span>
                         <h4>الهوية الرقمية بالمغرب: كيفاش تفعلها وتستعملها إلكترونياً؟</h4>
-                        <a class="es-card-link" href="eservice-03.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
-                <article class="es-card" data-search="مكتب الضبط الرقمي المراسلات الطلبات الإدارة">
+                <a class="es-card" href="eservice-04.html" data-search="مكتب الضبط الرقمي المراسلات الطلبات الإدارة" aria-label="مكتب الضبط الرقمي: كيفاش ترسل طلب أو وثيقة للإدارة عن بُعد؟">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85"
                              alt="مكتب عمل وإدارة" loading="lazy">
@@ -809,13 +816,13 @@
                     <div class="es-card-content">
                         <span class="es-card-label">المراسلات الرقمية</span>
                         <h4>مكتب الضبط الرقمي: كيفاش ترسل طلب أو وثيقة للإدارة عن بُعد؟</h4>
-                        <a class="es-card-link" href="eservice-04.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
-                <article class="es-card" data-search="تصحيح الإمضاء المصادقة الوثائق إلكترونياً">
+                <a class="es-card" href="eservice-05.html" data-search="تصحيح الإمضاء المصادقة الوثائق إلكترونياً" aria-label="تصحيح الإمضاء والمصادقة على الوثائق إلكترونياً: شنو المتاح؟">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=900&q=85"
                              alt="وثائق وأوراق إدارية" loading="lazy">
@@ -824,11 +831,11 @@
                     <div class="es-card-content">
                         <span class="es-card-label">الوثائق والإجراءات</span>
                         <h4>تصحيح الإمضاء والمصادقة على الوثائق إلكترونياً: شنو المتاح؟</h4>
-                        <a class="es-card-link" href="eservice-05.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
             </div>
 
@@ -841,7 +848,7 @@
 
             <div class="es-grid">
 
-                <article class="es-card" data-search="السجل العدلي البطاقة رقم 3 السوابق العدلية">
+                <a class="es-card" href="eservice-06.html" data-search="السجل العدلي البطاقة رقم 3 السوابق العدلية" aria-label="السجل العدلي عبر الإنترنت: كيفاش تطلب البطاقة رقم 3 وتتبع الطلب؟">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=85"
                              alt="كتاب قانوني وميزان العدالة" loading="lazy">
@@ -850,13 +857,13 @@
                     <div class="es-card-content">
                         <span class="es-card-label">السجل العدلي</span>
                         <h4>السجل العدلي عبر الإنترنت: كيفاش تطلب البطاقة رقم 3 وتتبع الطلب؟</h4>
-                        <a class="es-card-link" href="eservice-06.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
-                <article class="es-card" data-search="تتبع ملفات المحاكم القضية المحكمة">
+                <a class="es-card" href="eservice-07.html" data-search="تتبع ملفات المحاكم القضية المحكمة" aria-label="تتبع ملفات المحاكم إلكترونياً: كيفاش تعرف مستجدات القضية؟">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=900&q=85"
                              alt="قاعة محكمة" loading="lazy">
@@ -865,13 +872,13 @@
                     <div class="es-card-content">
                         <span class="es-card-label">تتبع القضايا</span>
                         <h4>تتبع ملفات المحاكم إلكترونياً: كيفاش تعرف مستجدات القضية؟</h4>
-                        <a class="es-card-link" href="eservice-07.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
-                <article class="es-card" data-search="جدول جلسات المحاكم تاريخ الجلسة المحكمة">
+                <a class="es-card" href="eservice-08.html" data-search="جدول جلسات المحاكم تاريخ الجلسة المحكمة" aria-label="جدول جلسات المحاكم بالمغرب: كيفاش تعرف تاريخ الجلسة؟">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1589391886645-d51941baf7fb?auto=format&fit=crop&w=900&q=85"
                              alt="مبنى قضائي" loading="lazy">
@@ -880,13 +887,13 @@
                     <div class="es-card-content">
                         <span class="es-card-label">جلسات المحاكم</span>
                         <h4>جدول جلسات المحاكم بالمغرب: كيفاش تعرف تاريخ الجلسة؟</h4>
-                        <a class="es-card-link" href="eservice-08.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
-                <article class="es-card" data-search="غرامات مخالفات السير أداء الغرامات">
+                <a class="es-card" href="eservice-09.html" data-search="غرامات مخالفات السير أداء الغرامات" aria-label="أداء غرامات مخالفات السير إلكترونياً: طريقة الأداء والتحقق؟">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40a?auto=format&fit=crop&w=900&q=85"
                              alt="قيادة سيارة على الطريق" loading="lazy">
@@ -895,13 +902,13 @@
                     <div class="es-card-content">
                         <span class="es-card-label">مخالفات السير</span>
                         <h4>أداء غرامات مخالفات السير إلكترونياً: طريقة الأداء والتحقق؟</h4>
-                        <a class="es-card-link" href="eservice-09.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
-                <article class="es-card" data-search="السجل التجاري مستخرج السجل التجاري المقاولات">
+                <a class="es-card" href="eservice-10.html" data-search="السجل التجاري مستخرج السجل التجاري المقاولات" aria-label="السجل التجاري عبر الإنترنت: كيفاش تطلب مستخرج السجل التجاري؟">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=85"
                              alt="وثائق خاصة بالمقاولات والأعمال" loading="lazy">
@@ -910,11 +917,11 @@
                     <div class="es-card-content">
                         <span class="es-card-label">السجل التجاري</span>
                         <h4>السجل التجاري عبر الإنترنت: كيفاش تطلب مستخرج السجل التجاري؟</h4>
-                        <a class="es-card-link" href="eservice-10.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
             </div>
 
@@ -927,7 +934,7 @@
 
             <div class="es-grid">
 
-                <article class="es-card" data-search="SIMPL الضرائب التصريحات الضريبية">
+                <a class="es-card" href="eservice-11.html" data-search="SIMPL الضرائب التصريحات الضريبية" aria-label="بوابة SIMPL للضرائب: كيفاش تستعمل الخدمات والتصريحات الضريبية؟">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=85"
                              alt="حسابات وملفات مالية" loading="lazy">
@@ -936,13 +943,13 @@
                     <div class="es-card-content">
                         <span class="es-card-label">الخدمات الضريبية</span>
                         <h4>بوابة SIMPL للضرائب: كيفاش تستعمل الخدمات والتصريحات الضريبية؟</h4>
-                        <a class="es-card-link" href="eservice-11.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
-                <article class="es-card" data-search="أداء الضرائب الرسوم الخزينة العامة">
+                <a class="es-card" href="eservice-12.html" data-search="أداء الضرائب الرسوم الخزينة العامة" aria-label="أداء الضرائب والرسوم عبر الإنترنت: خدمات الخزينة العامة">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=85"
                              alt="أداء إلكتروني بواسطة البطاقة" loading="lazy">
@@ -951,13 +958,13 @@
                     <div class="es-card-content">
                         <span class="es-card-label">الأداء الإلكتروني</span>
                         <h4>أداء الضرائب والرسوم عبر الإنترنت: خدمات الخزينة العامة</h4>
-                        <a class="es-card-link" href="eservice-12.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
-                <article class="es-card" data-search="الضريبة السنوية السيارات vignette أداء الضريبة">
+                <a class="es-card" href="eservice-13.html" data-search="الضريبة السنوية السيارات vignette أداء الضريبة" aria-label="الضريبة السنوية على السيارات: كيفاش تتحقق من الأداء؟">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=85"
                              alt="سيارة على الطريق" loading="lazy">
@@ -966,13 +973,13 @@
                     <div class="es-card-content">
                         <span class="es-card-label">ضريبة السيارات</span>
                         <h4>الضريبة السنوية على السيارات: كيفاش تتحقق من الأداء؟</h4>
-                        <a class="es-card-link" href="eservice-13.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
-                <article class="es-card" data-search="السجل الوطني للسكان RNP التسجيل المعطيات">
+                <a class="es-card" href="eservice-14.html" data-search="السجل الوطني للسكان RNP التسجيل المعطيات" aria-label="السجل الوطني للسكان RNP: كيفاش تسجل وتدبر معطياتك؟">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85"
                              alt="استخدام الحاسوب في خدمة رقمية" loading="lazy">
@@ -981,11 +988,11 @@
                     <div class="es-card-content">
                         <span class="es-card-label">الخدمات الاجتماعية</span>
                         <h4>السجل الوطني للسكان RNP: كيفاش تسجل وتدبر معطياتك؟</h4>
-                        <a class="es-card-link" href="eservice-14.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
             </div>
 
@@ -998,7 +1005,7 @@
 
             <div class="es-grid">
 
-                <article class="es-card" data-search="مسار Massar النقط النتائج التلميذ">
+                <a class="es-card" href="eservice-15.html" data-search="مسار Massar النقط النتائج التلميذ" aria-label="منصة مسار Massar: كيفاش تطلع النقط والنتائج؟">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85"
                              alt="تلاميذ داخل فصل دراسي" loading="lazy">
@@ -1007,13 +1014,13 @@
                     <div class="es-card-content">
                         <span class="es-card-label">الخدمات التعليمية</span>
                         <h4>منصة مسار Massar: كيفاش تطلع النقط والنتائج؟</h4>
-                        <a class="es-card-link" href="eservice-15.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
-                <article class="es-card" data-search="التوجيه الجامعي التسجيل الجامعة الطلبات">
+                <a class="es-card" href="eservice-16.html" data-search="التوجيه الجامعي التسجيل الجامعة الطلبات" aria-label="التوجيه والتسجيل الجامعي: كيفاش تدبر طلباتك إلكترونياً؟">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=85"
                              alt="طلاب في الحرم الجامعي" loading="lazy">
@@ -1022,13 +1029,13 @@
                     <div class="es-card-content">
                         <span class="es-card-label">التعليم العالي</span>
                         <h4>التوجيه والتسجيل الجامعي: كيفاش تدبر طلباتك إلكترونياً؟</h4>
-                        <a class="es-card-link" href="eservice-16.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
-                <article class="es-card" data-search="الخدمات القنصلية موعد القنصلية المغاربة الخارج">
+                <a class="es-card" href="eservice-17.html" data-search="الخدمات القنصلية موعد القنصلية المغاربة الخارج" aria-label="الخدمات القنصلية الإلكترونية: كيفاش تطلب موعداً أو خدمة عن بُعد؟">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85"
                              alt="استعمال الخدمات الإلكترونية" loading="lazy">
@@ -1037,13 +1044,13 @@
                     <div class="es-card-content">
                         <span class="es-card-label">الخدمات القنصلية</span>
                         <h4>الخدمات القنصلية الإلكترونية: كيفاش تطلب موعداً أو خدمة عن بُعد؟</h4>
-                        <a class="es-card-link" href="eservice-17.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
-                <article class="es-card" data-search="Emploi Public مباريات الوظيفة العمومية الترشيح">
+                <a class="es-card" href="eservice-18.html" data-search="Emploi Public مباريات الوظيفة العمومية الترشيح" aria-label="بوابة Emploi Public: كيفاش تقلب على المباريات وتترشح؟">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85"
                              alt="فريق عمل داخل مكتب" loading="lazy">
@@ -1052,13 +1059,13 @@
                     <div class="es-card-content">
                         <span class="es-card-label">الوظيفة العمومية</span>
                         <h4>بوابة Emploi Public: كيفاش تقلب على المباريات وتترشح؟</h4>
-                        <a class="es-card-link" href="eservice-18.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
-                <article class="es-card" data-search="DirectEntreprise إنشاء مقاولة إلكترونياً">
+                <a class="es-card" href="eservice-19.html" data-search="DirectEntreprise إنشاء مقاولة إلكترونياً" aria-label="إنشاء مقاولة إلكترونياً بالمغرب: كيفاش تستعمل DirectEntreprise؟">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=85"
                              alt="مكتب شركة حديث" loading="lazy">
@@ -1067,13 +1074,13 @@
                     <div class="es-card-content">
                         <span class="es-card-label">إنشاء المقاولات</span>
                         <h4>إنشاء مقاولة إلكترونياً بالمغرب: كيفاش تستعمل DirectEntreprise؟</h4>
-                        <a class="es-card-link" href="eservice-19.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
-                <article class="es-card" data-search="OMPIC الاسم التجاري معلومات المقاولات">
+                <a class="es-card" href="eservice-20.html" data-search="OMPIC الاسم التجاري معلومات المقاولات" aria-label="خدمات OMPIC عبر الإنترنت: البحث عن اسم تجاري ومعلومات المقاولات">
                     <div class="es-card-image">
                         <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=85"
                              alt="ملفات ووثائق خاصة بالشركات" loading="lazy">
@@ -1082,11 +1089,11 @@
                     <div class="es-card-content">
                         <span class="es-card-label">المعلومات التجارية</span>
                         <h4>خدمات OMPIC عبر الإنترنت: البحث عن اسم تجاري ومعلومات المقاولات</h4>
-                        <a class="es-card-link" href="eservice-20.html">
+                        <span class="es-card-link">
                             <span>اقرأ الدليل</span><span>←</span>
-                        </a>
+                        </span>
                     </div>
-                </article>
+                </a>
 
             </div>
 
@@ -1186,4 +1193,3 @@
 
 </body>
 </html>
-```
