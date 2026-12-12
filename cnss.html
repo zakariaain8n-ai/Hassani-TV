@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -366,6 +365,7 @@
             border: 1px solid var(--border);
             border-radius: 10px;
             background: var(--surface);
+            cursor: pointer;
             transition: border-color .2s, box-shadow .2s, transform .2s;
         }
 
@@ -373,6 +373,11 @@
             transform: translateY(-2px);
             border-color: #b9d7c3;
             box-shadow: 0 5px 16px rgba(20, 60, 38, .045);
+        }
+
+        .cnss-card:focus-visible {
+            outline: 3px solid var(--green);
+            outline-offset: 3px;
         }
 
         .cnss-card[hidden] { display: none !important; }
@@ -846,6 +851,40 @@
     let activeFilter = "all";
 
     /*
+      جعل البطاقة كاملة قابلة للضغط.
+      الضغط على الروابط الموجودة داخل البطاقة يبقى كما هو.
+    */
+    cards.forEach(function (card) {
+        const titleLink = card.querySelector("h3 a");
+
+        if (!titleLink) return;
+
+        card.setAttribute("tabindex", "0");
+        card.setAttribute("role", "link");
+        card.setAttribute(
+            "aria-label",
+            "فتح المقال: " + titleLink.textContent.trim()
+        );
+
+        card.addEventListener("click", function (event) {
+            // لا نتدخل إذا كان الضغط على رابط داخلي
+            if (event.target.closest("a")) return;
+
+            window.location.href = titleLink.href;
+        });
+
+        // دعم لوحة المفاتيح
+        card.addEventListener("keydown", function (event) {
+            if (event.target !== card) return;
+
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                window.location.href = titleLink.href;
+            }
+        });
+    });
+
+    /*
       قاموس مرادفات وعبارات مرتبطة بكل مقال.
       يمكن إضافة كلمات جديدة لكل مقال من هنا.
     */
@@ -1227,4 +1266,3 @@
 
 </body>
 </html>
-```
